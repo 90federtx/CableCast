@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.6
+
+### Novità
+
+- Interfaccia, guida e messaggi disponibili in italiano, inglese e spagnolo. La lingua dell'app viene salvata nelle impostazioni e applicata al successivo avvio; le risorse mancanti ricadono sull'italiano.
+- L'installer rileva la lingua di Windows e consente di selezionare manualmente italiano, inglese o spagnolo; pagine e messaggi di installazione, upgrade, repair e reinstall sono localizzati.
+- La pagina Log include i comandi per riavviare ADB, aprire la cartella dei log ed esportare un report diagnostico.
+
+### Migliorato
+
+- Il report evidenzia lo stato di ADB, dispositivo, autorizzazione USB, scrcpy, controller, modalità UHID/AOA e profilo attivo.
+- Le indicazioni Xiaomi/Redmi/POCO includono diagnostica condizionale per autorizzazioni, MIUI/HyperOS, UHID e INJECT_EVENTS senza presumere che le singole opzioni siano presenti su ogni modello.
+- L'installer non termina più processi `adb.exe` estranei: arresta il server ADB associato all'installazione.
+- Upgrade, repair e reinstall continuano a mantenere impostazioni e profili in `%APPDATA%\CableCast`.
+
 ## 1.1.5
 
 ### Corretto

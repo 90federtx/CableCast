@@ -14,6 +14,7 @@ public partial class App : Application
 
     protected override void OnStartup(StartupEventArgs e)
     {
+        Loc.InitializeFromSettings(AppInfo.SettingsPath);
         base.OnStartup(e);
 
         _singleInstance = new Mutex(true, $"Local\\{AppInfo.Name}.SingleInstance", out var createdNew);
@@ -49,8 +50,8 @@ public partial class App : Application
             {
                 args.Handled = true;
                 MessageBox.Show(
-                    "Si è verificato un problema non critico. L'applicazione continuerà a funzionare, ma potrebbe essere necessario riprovare l'ultima operazione.",
-                    "CableCast - Errore recuperabile",
+                    Loc.Get("App_ErrorRecoverable"),
+                    Loc.Get("App_ErrorRecoverableTitle"),
                     MessageBoxButton.OK,
                     MessageBoxImage.Warning);
             }
@@ -58,8 +59,8 @@ public partial class App : Application
             {
                 args.Handled = false;
                 MessageBox.Show(
-                    "Si è verificato un errore critico. CableCast verrà chiusa per evitare di lasciare lo stato dell'applicazione danneggiato.",
-                    "CableCast - Errore critico",
+                    Loc.Get("App_ErrorCritical"),
+                    Loc.Get("App_ErrorCriticalTitle"),
                     MessageBoxButton.OK,
                     MessageBoxImage.Error);
                 Shutdown();
@@ -74,8 +75,8 @@ public partial class App : Application
         {
             System.Diagnostics.Debug.WriteLine($"Errore critico all'avvio: {ex}");
             MessageBox.Show(
-                "CableCast non può essere avviata correttamente perché lo stato dell'applicazione non è disponibile.",
-                "CableCast - Avvio interrotto",
+                Loc.Get("App_StartupFailed"),
+                Loc.Get("App_StartupFailedTitle"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Error);
             Shutdown();

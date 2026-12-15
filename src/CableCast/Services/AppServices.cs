@@ -37,7 +37,12 @@ public sealed class AppServices : IServiceProvider, IDisposable
         {
             var status = Monitor.Current;
             return DiagnosticsBuilder.Build(status, Settings, Profiles.ActiveName, Log.AsText(),
-                deviceInfo: Monitor.GetDeviceInfoFor(status.Device?.Serial));
+                deviceInfo: Monitor.GetDeviceInfoFor(status.Device?.Serial), mirrorState: Runner.State,
+                controllerDetected: SdlControllers.Detect(Log).Count > 0);
+        }, async () =>
+        {
+            if (Runner.IsActive) Runner.Stop();
+            return await Monitor.RestartAdbAsync();
         });
     }
 

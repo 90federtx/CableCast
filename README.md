@@ -11,7 +11,7 @@ Mostra e controlla il tuo telefono Android sul PC tramite cavo USB. Pensato sopr
 
 ## Installazione
 
-1. Esegui `CableCast-Setup-1.1.5.exe` e segui la procedura guidata.
+1. Esegui `CableCast-Setup-1.1.6.exe` e segui la procedura guidata. La lingua dell'installer viene rilevata da Windows e può essere scelta manualmente.
 2. Avvia CableCast dal menu Start.
 
 ## Preparare il telefono (una sola volta)
@@ -21,7 +21,7 @@ Mostra e controlla il tuo telefono Android sul PC tramite cavo USB. Pensato sopr
 3. Collega il cavo. Sul telefono compare "Consentire il debug USB?": spunta "Consenti sempre" e conferma.
 Non trovi la voce? Guida per ogni marca (Xiaomi/Redmi, Samsung, Pixel, OnePlus, OPPO, Huawei…): [TUTORIAL-TELEFONI.md](TUTORIAL-TELEFONI.md).
 
-L'app ha una procedura guidata in italiano che ti accompagna in questi passaggi e mostra lo stato del dispositivo (non collegato, non autorizzato, pronto…).
+L'app include una procedura guidata localizzata in italiano, inglese e spagnolo che ti accompagna in questi passaggi e mostra lo stato del dispositivo (non collegato, non autorizzato, pronto…).
 
 ## Uso
 
@@ -50,11 +50,11 @@ In Impostazioni puoi attivare «Usa il controller con il layout PS5» (PS4, Swit
 
 ### Aspetto
 
-Impostazioni → Aspetto: tema Giorno o Notte, applicato subito e ricordato.
+Impostazioni → Aspetto: tema Giorno o Notte, applicato subito e ricordato. Qui puoi scegliere Italiano, English o Español; la lingua scelta viene salvata in `%APPDATA%\CableCast\settings.json` e applicata al successivo avvio. Se una traduzione non è disponibile, viene usato l'italiano.
 
-Aggiornamenti: all'avvio, se sei online, l'app controlla se esiste una nuova release su GitHub. Puoi scaricare l'aggiornamento e avviare l'upgrade dall'app. Chiudendo il banner, la stessa versione non viene riproposta; la scelta è ricordata. L'upgrade mantiene impostazioni e profili in `%APPDATA%\CableCast`. La ricerca si può disattivare in Impostazioni.
+Aggiornamenti: all'avvio, se sei online, l'app controlla se esiste una nuova release su GitHub. Puoi scaricare l'aggiornamento e avviare l'upgrade dall'app. Chiudendo il banner, la stessa versione non viene riproposta; la scelta è ricordata. L'upgrade mantiene impostazioni e profili in `%APPDATA%\CableCast`. Anche repair e reinstall mantengono questi dati; la ricerca si può disattivare in Impostazioni.
 
-I registri dettagliati di sessione (adb, scrcpy, connessioni e controller) sono salvati in `%APPDATA%\CableCast\Logs`. Le copie del registro mascherano seriali rilevati, indirizzi di rete, email e il percorso del profilo Windows; i file ruotano e vengono conservati per un periodo limitato.
+I registri dettagliati di sessione (adb, scrcpy, connessioni e controller) sono salvati in `%APPDATA%\CableCast\Logs`. In **Log** puoi riavviare ADB, aprire la cartella dei log, copiare la diagnostica o esportare un report. Il report riassume ADB, dispositivo, autorizzazione USB, scrcpy, controller, modalità UHID/AOA e profilo attivo. Le copie del registro mascherano seriali rilevati, indirizzi di rete, email e il percorso del profilo Windows; i file ruotano e vengono conservati per un periodo limitato.
 
 ## Problemi comuni
 

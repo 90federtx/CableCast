@@ -1,6 +1,6 @@
 ; Installer CableCast. Si compila con build.ps1 (passa AppVersion e PublishDir).
 #ifndef AppVersion
-  #define AppVersion "1.1.5"
+  #define AppVersion "1.1.6"
 #endif
 #ifndef PublishDir
   #define PublishDir "..\artifacts\publish"
@@ -30,13 +30,16 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 PrivilegesRequired=admin
 WizardStyle=modern
+ShowLanguageDialog=yes
 CloseApplications=yes
 
 [Languages]
 Name: "italian"; MessagesFile: "compiler:Languages\Italian.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"
+Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
+Name: "desktopicon"; Description: "{cm:DesktopIconTask}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
 Source: "{#PublishDir}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
@@ -45,11 +48,19 @@ Source: "..\THIRD-PARTY-NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\{#AppExe}"
-Name: "{group}\Disinstalla {#AppName}"; Filename: "{uninstallexe}"
+Name: "{group}\{cm:UninstallProgram,{#AppName}}"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; Tasks: desktopicon
 
 [Run]
 Filename: "{app}\{#AppExe}"; Description: "{cm:LaunchProgram,{#AppName}}"; Flags: nowait postinstall skipifsilent
+
+[CustomMessages]
+italian.DesktopIconTask=Crea un collegamento sul desktop
+english.DesktopIconTask=Create a desktop shortcut
+spanish.DesktopIconTask=Crear un acceso directo en el escritorio
+italian.UninstallProgram=Disinstalla %1
+english.UninstallProgram=Uninstall %1
+spanish.UninstallProgram=Desinstalar %1
 
 [Code]
 var
@@ -66,7 +77,16 @@ begin
   Adb := ExpandConstant('{app}\tools\scrcpy\adb.exe');
   if FileExists(Adb) then
     Exec(Adb, 'kill-server', '', SW_HIDE, ewWaitUntilTerminated, Code);
-  Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM adb.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
+end;
+
+function Translate(const Italian, English, Spanish: String): String;
+begin
+  if ActiveLanguage = 'english' then
+    Result := English
+  else if ActiveLanguage = 'spanish' then
+    Result := Spanish
+  else
+    Result := Italian;
 end;
 
 function NextVersionPart(var Value: String): Integer;
@@ -130,8 +150,13 @@ begin
   if Comparison < 0 then
   begin
     Result := MsgBox(
-      'È già installata una versione più recente di CableCast (' + ExistingVersion +
-      '). Vuoi continuare e installare la versione precedente ' + '{#AppVersion}' + '?',
+      Translate(
+        'È già installata una versione più recente di CableCast (' + ExistingVersion +
+          '). Vuoi continuare e installare la versione precedente {#AppVersion}?',
+        'A newer version of CableCast (' + ExistingVersion +
+          ') is already installed. Do you want to install the older version {#AppVersion}?',
+        'Ya hay instalada una versión más reciente de CableCast (' + ExistingVersion +
+          '). ¿Quieres instalar la versión anterior {#AppVersion}?'),
       mbConfirmation, MB_YESNO) = IDYES;
   end;
 end;
@@ -142,37 +167,62 @@ var
 begin
   if ExistingVersion = '' then
   begin
-    WizardForm.WelcomeLabel1.Caption := 'Benvenuto nell''installazione di CableCast';
-    WizardForm.WelcomeLabel2.Caption := 'Questa procedura installerà CableCast ' + '{#AppVersion}' + ' sul computer.';
+    WizardForm.WelcomeLabel1.Caption := Translate(
+      'Benvenuto nell''installazione di CableCast', 'Welcome to CableCast Setup', 'Te damos la bienvenida al instalador de CableCast');
+    WizardForm.WelcomeLabel2.Caption := Translate(
+      'Questa procedura installerà CableCast {#AppVersion} sul computer.',
+      'This wizard will install CableCast {#AppVersion} on your computer.',
+      'Este asistente instalará CableCast {#AppVersion} en el equipo.');
     Exit;
   end;
 
   Comparison := CompareVersions('{#AppVersion}', ExistingVersion);
   if Comparison > 0 then
   begin
-    WizardForm.WelcomeLabel1.Caption := 'Aggiornamento di CableCast';
-    WizardForm.WelcomeLabel2.Caption := 'CableCast verrà aggiornato dalla versione ' + ExistingVersion +
-      ' alla versione ' + '{#AppVersion}' + '. Le impostazioni e i profili personali verranno mantenuti.';
+    WizardForm.WelcomeLabel1.Caption := Translate('Aggiornamento di CableCast', 'Updating CableCast', 'Actualización de CableCast');
+    WizardForm.WelcomeLabel2.Caption := Translate(
+      'CableCast verrà aggiornato dalla versione ' + ExistingVersion +
+        ' alla versione {#AppVersion}. Le impostazioni e i profili personali verranno mantenuti.',
+      'CableCast will be upgraded from version ' + ExistingVersion +
+        ' to version {#AppVersion}. Your settings and profiles will be kept.',
+      'CableCast se actualizará de la versión ' + ExistingVersion +
+        ' a la versión {#AppVersion}. Se conservarán la configuración y los perfiles.');
   end
   else if Comparison = 0 then
   begin
-    WizardForm.WelcomeLabel1.Caption := 'Manutenzione di CableCast';
-    WizardForm.WelcomeLabel2.Caption := 'La versione ' + ExistingVersion +
-      ' è già installata. Scegli se riparare l''installazione o reinstallare la versione corrente.';
+    WizardForm.WelcomeLabel1.Caption := Translate('Manutenzione di CableCast', 'CableCast maintenance', 'Mantenimiento de CableCast');
+    WizardForm.WelcomeLabel2.Caption := Translate(
+      'La versione ' + ExistingVersion + ' è già installata. Scegli se riparare l''installazione o reinstallare la versione corrente.',
+      'Version ' + ExistingVersion + ' is already installed. Choose to repair the installation or reinstall the current version.',
+      'La versión ' + ExistingVersion + ' ya está instalada. Elige reparar la instalación o volver a instalar la versión actual.');
     MaintenancePage := CreateInputOptionPage(wpWelcome,
-      'Manutenzione dell''installazione',
-      'Scegli un''operazione',
-      'In entrambi i casi le impostazioni e i profili personali vengono mantenuti.',
+      Translate('Manutenzione dell''installazione', 'Installation maintenance', 'Mantenimiento de la instalación'),
+      Translate('Scegli un''operazione', 'Choose an operation', 'Elige una operación'),
+      Translate('In entrambi i casi le impostazioni e i profili personali vengono mantenuti.',
+        'Your settings and profiles are kept in either case.',
+        'La configuración y los perfiles se conservan en ambos casos.'),
       True, False);
-    MaintenancePage.Add('Ripara l''installazione mantenendo i file personali e le scorciatoie.');
-    MaintenancePage.Add('Disinstalla e reinstalla la versione corrente; i dati personali restano conservati.');
+    MaintenancePage.Add(Translate(
+      'Ripara l''installazione mantenendo i file personali e le scorciatoie.',
+      'Repair the installation while keeping personal files and shortcuts.',
+      'Repara la instalación conservando los archivos personales y los accesos directos.'));
+    MaintenancePage.Add(Translate(
+      'Disinstalla e reinstalla la versione corrente; i dati personali restano conservati.',
+      'Uninstall and reinstall the current version; personal data is preserved.',
+      'Desinstala y vuelve a instalar la versión actual; se conservan los datos personales.'));
     MaintenancePage.SelectedValueIndex := 0;
   end
   else
   begin
-    WizardForm.WelcomeLabel1.Caption := 'Installazione di una versione precedente';
-    WizardForm.WelcomeLabel2.Caption := 'Stai installando CableCast ' + '{#AppVersion}' +
-      ' sopra la versione ' + ExistingVersion + '. Le impostazioni e i profili personali verranno mantenuti.';
+    WizardForm.WelcomeLabel1.Caption := Translate(
+      'Installazione di una versione precedente', 'Installing an older version', 'Instalando una versión anterior');
+    WizardForm.WelcomeLabel2.Caption := Translate(
+      'Stai installando CableCast {#AppVersion} sopra la versione ' + ExistingVersion +
+        '. Le impostazioni e i profili personali verranno mantenuti.',
+      'You are installing CableCast {#AppVersion} over version ' + ExistingVersion +
+        '. Your settings and profiles will be kept.',
+      'Vas a instalar CableCast {#AppVersion} sobre la versión ' + ExistingVersion +
+        '. Se conservarán la configuración y los perfiles.');
   end;
 
 end;
@@ -219,13 +269,19 @@ begin
         Uninstaller := UninstallerExecutable(ExistingUninstallString);
         if (Uninstaller = '') or not FileExists(Uninstaller) then
         begin
-          Result := 'Non è stato possibile trovare il programma di disinstallazione esistente.';
+          Result := Translate(
+            'Non è stato possibile trovare il programma di disinstallazione esistente.',
+            'The existing uninstaller could not be found.',
+            'No se encontró el desinstalador existente.');
           Exit;
         end;
         if not Exec(Uninstaller, '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART', '',
           SW_HIDE, ewWaitUntilTerminated, ResultCode) or (ResultCode <> 0) then
         begin
-          Result := 'La disinstallazione della versione corrente non è riuscita; CableCast non è stata modificata.';
+          Result := Translate(
+            'La disinstallazione della versione corrente non è riuscita; CableCast non è stata modificata.',
+            'Uninstalling the current version failed; CableCast was not changed.',
+            'No se pudo desinstalar la versión actual; CableCast no se ha modificado.');
           Exit;
         end;
         ReinstallCompleted := True;

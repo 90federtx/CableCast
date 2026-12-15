@@ -9,6 +9,7 @@ namespace CableCast.ViewModels;
 public sealed record IntOption(int Value, string Label);
 public sealed record GamepadOption(GamepadMode Mode, string Label);
 public sealed record ThemeOption(string Value, string Label);
+public sealed record LanguageOption(string Code, string Label);
 
 /// <summary>Una riga della mappa tasti: "il tasto PS5 X viene dal pulsante fisico Y".</summary>
 public sealed class ButtonRow : ObservableObject
@@ -78,9 +79,17 @@ public sealed partial class SettingsViewModel : ObservableObject
         new ThemeOption("Dark", Loc.Get("Theme_Dark")),
     };
 
+    public IReadOnlyList<LanguageOption> Languages { get; } = new[]
+    {
+        new LanguageOption("it", "Italiano"),
+        new LanguageOption("en", "English"),
+        new LanguageOption("es", "Español"),
+    };
+
     public ObservableCollection<ButtonRow> ButtonRows { get; } = new();
 
     [ObservableProperty] private string _detectResult = "";
+    [ObservableProperty] private string _languageRestartNote = "";
 
     public SettingsViewModel(MirrorSettings settings, ProfileStore profiles, LogService log)
     {
@@ -114,6 +123,19 @@ public sealed partial class SettingsViewModel : ObservableObject
             if (value == _profiles.CheckUpdates) return;
             _profiles.SetCheckUpdates(value);
             OnPropertyChanged();
+        }
+    }
+
+    public string Language
+    {
+        get => _profiles.Language;
+        set
+        {
+            var language = Loc.NormalizeLanguage(value);
+            if (language == _profiles.Language) return;
+            _profiles.SetLanguage(language);
+            OnPropertyChanged();
+            LanguageRestartNote = Loc.Get("Settings_LanguageRestart");
         }
     }
 

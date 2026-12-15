@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Nav_Home" xml:space="preserve"><value>Phone</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Nav_Profiles" xml:space="preserve"><value>Profiles</value></data>
+  <data name="Nav_Log" xml:space="preserve"><value>Logs</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>About</value></data>
+  <data name="Nav_Phones" xml:space="preserve"><value>Phone guide</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Exit</value></data>
+  <data name="Tray_StillRunning" xml:space="preserve"><value>{0} is still running in the notification area.</value></data>
+  <data name="About_Title" xml:space="preserve"><value>About</value></data>
+  <data name="About_Version" xml:space="preserve"><value>{0} version {1}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>View and control your Android phone on your PC over USB, designed for gaming with a controller connected to the computer. scrcpy does the actual work; this app provides a simple interface.</value></data>
+  <data name="About_Credits" xml:space="preserve"><value>Credits</value></data>
+  <data name="About_ScrcpyLine" xml:space="preserve"><value>scrcpy {0} (Genymobile and contributors), Apache 2.0 license. Included unmodified from the official release.</value></data>
+  <data name="About_OtherCredits" xml:space="preserve"><value>Interface: WPF-UI (MIT) and CommunityToolkit.Mvvm (MIT). Full license texts are in the third-party notices file.</value></data>
+  <data name="About_OpenScrcpy" xml:space="preserve"><value>scrcpy website</value></data>
+  <data name="About_OpenNotices" xml:space="preserve"><value>Third-party notices</value></data>
+  <data name="About_OpenScrcpyLicense" xml:space="preserve"><value>scrcpy license</value></data>
+  <data name="About_OpenFailed" xml:space="preserve"><value>Could not open: {0}</value></data>
+  <data name="Home_Title" xml:space="preserve"><value>Your phone</value></data>
+  <data name="Home_CheckNow" xml:space="preserve"><value>Check now</value></data>
+  <data name="Home_OpenWizard" xml:space="preserve"><value>Step-by-step guide</value></data>
+  <data name="Home_Searching_Title" xml:space="preserve"><value>Searching…</value></data>
+  <data name="Home_Searching_Text" xml:space="preserve"><value>Looking for the connected phone.</value></data>
+  <data name="Home_AdbUnavailable_Title" xml:space="preserve"><value>ADB component unavailable</value></data>
+  <data name="Home_AdbUnavailable_Text" xml:space="preserve"><value>ADB, the component that communicates with your phone, is unavailable. Retrying automatically; if the problem persists, reinstall {0}. Details: {1}</value></data>
+  <data name="Home_NoDevice_Title" xml:space="preserve"><value>No phone connected</value></data>
+  <data name="Home_NoDevice_Text" xml:space="preserve"><value>Connect your phone to the PC with a USB cable that supports data (not charging only).</value></data>
+  <data name="Home_UsbDebuggingOff_Title" xml:space="preserve"><value>USB debugging is off</value></data>
+  <data name="Home_UsbDebuggingOff_Text" xml:space="preserve"><value>Windows can see the phone ({0}), but USB debugging is not enabled. Follow the guide to turn it on.</value></data>
+  <data name="Home_Unauthorized_Title" xml:space="preserve"><value>Phone not authorized</value></data>
+  <data name="Home_Unauthorized_Text" xml:space="preserve"><value>The phone should show a “Allow USB debugging?” prompt. Check “Always allow from this computer” and tap Allow.</value></data>
+  <data name="Home_Offline_Title" xml:space="preserve"><value>Phone is not responding</value></data>
+  <data name="Home_Offline_Text" xml:space="preserve"><value>The phone is detected but not responding (state: {0}). Unplug and reconnect the cable, then unlock the screen.</value></data>
+  <data name="Home_Ready_Title" xml:space="preserve"><value>Ready</value></data>
+  <data name="Home_Ready_Text" xml:space="preserve"><value>{0} is connected and ready.</value></data>
+  <data name="Home_SelectDevice" xml:space="preserve"><value>Device to use</value></data>
+  <data name="Home_Start" xml:space="preserve"><value>Start mirroring</value></data>
+  <data name="Home_Stop" xml:space="preserve"><value>Stop mirroring</value></data>
+  <data name="Home_Starting" xml:space="preserve"><value>Starting…</value></data>
+  <data name="Home_Stopping" xml:space="preserve"><value>Stopping…</value></data>
+  <data name="Home_Running" xml:space="preserve"><value>Mirroring active</value></data>
+  <data name="Wizard_Title" xml:space="preserve"><value>Enable USB debugging</value></data>
+  <data name="Wizard_Intro" xml:space="preserve"><value>You only need to do this once. Menu names may vary slightly by phone brand.</value></data>
+  <data name="Wizard_Step1_Title" xml:space="preserve"><value>1. Unlock Developer options</value></data>
+  <data name="Wizard_Step1_Text" xml:space="preserve"><value>Go to Settings › About phone (or About device) and tap “Build number” 7 times (on some phones it is under “Software information”). Enter your PIN if asked.</value></data>
+  <data name="Wizard_Step2_Title" xml:space="preserve"><value>2. Enable USB debugging</value></data>
+  <data name="Wizard_Step2_Text" xml:space="preserve"><value>Go to Settings › System › Developer options (or near the bottom of Settings) and turn on “USB debugging”.</value></data>
+  <data name="Wizard_Step3_Title" xml:space="preserve"><value>3. Connect the cable and allow access</value></data>
+  <data name="Wizard_Step3_Text" xml:space="preserve"><value>Connect your phone to the PC. When “Allow USB debugging?” appears, check “Always allow” and tap Allow.</value></data>
+  <data name="Wizard_Step4_Title" xml:space="preserve"><value>4. Check the USB mode</value></data>
+  <data name="Wizard_Step4_Text" xml:space="preserve"><value>If the phone is not found, open the notification shade, tap “Charging this device via USB” and choose “File transfer”.</value></data>
+  <data name="Wizard_Status" xml:space="preserve"><value>Current status: {0}</value></data>
+  <data name="Wizard_Back" xml:space="preserve"><value>Back to phone</value></data>
+  <data name="Settings_Title" xml:space="preserve"><value>Mirroring settings</value></data>
+  <data name="Settings_Resolution" xml:space="preserve"><value>Maximum resolution</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>Maximum FPS</value></data>
+  <data name="Settings_Bitrate" xml:space="preserve"><value>Video bitrate (Mbit/s)</value></data>
+  <data name="Settings_Audio" xml:space="preserve"><value>Stream phone audio to the PC</value></data>
+  <data name="Settings_ScreenOff" xml:space="preserve"><value>Turn off the phone screen</value></data>
+  <data name="Settings_StayAwake" xml:space="preserve"><value>Keep the phone awake</value></data>
+  <data name="Settings_OnTop" xml:space="preserve"><value>Keep window always on top</value></data>
+  <data name="Settings_Fullscreen" xml:space="preserve"><value>Fullscreen</value></data>
+  <data name="Settings_WindowTitle" xml:space="preserve"><value>Window title (blank = automatic)</value></data>
+  <data name="Settings_Gamepad" xml:space="preserve"><value>Gamepad</value></data>
+  <data name="Settings_GamepadHelp" xml:space="preserve"><value>UHID simulates an HID controller using the phone's UHID module; it also works over Wi-Fi and is recommended, but may not work on some devices or Android versions. AOA uses the USB accessory protocol; on Windows it may not work while mirroring because ADB already has the USB device open.</value></data>
+  <data name="Settings_ThemeTitle" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Application language</value></data>
+  <data name="Settings_LanguageRestart" xml:space="preserve"><value>The selected language will be applied the next time you start the app.</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Theme (Light / Dark)</value></data>
+  <data name="Settings_CheckUpdates" xml:space="preserve"><value>Check for updates at startup (requires internet)</value></data>
+  <data name="Settings_ControllerTitle" xml:space="preserve"><value>Use controller as PS5</value></data>
+  <data name="Settings_ControllerAsPs5" xml:space="preserve"><value>Treat any controller as a PS5 controller</value></data>
+  <data name="Settings_ControllerNote" xml:space="preserve"><value>Runs on the PC: controller buttons (PS4, Switch Pro, Xbox, etc.) are mapped to a PS5 layout before being sent to the phone. The phone will not see a real DualSense; scrcpy uses its own generic gamepad identity.</value></data>
+  <data name="Settings_ButtonMapTitle" xml:space="preserve"><value>Button mapping</value></data>
+  <data name="Settings_ButtonMapHelp" xml:space="preserve"><value>For each PS5 button, choose which physical controller button activates it.</value></data>
+  <data name="Settings_DetectControllers" xml:space="preserve"><value>Detect controllers</value></data>
+  <data name="Settings_ResetMap" xml:space="preserve"><value>Reset</value></data>
+  <data name="Gamepad_Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="Gamepad_Uhid" xml:space="preserve"><value>UHID (recommended)</value></data>
+  <data name="Gamepad_Aoa" xml:space="preserve"><value>AOA (USB only)</value></data>
+  <data name="Res_Original" xml:space="preserve"><value>Original</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Log_Title" xml:space="preserve"><value>Event log</value></data>
+  <data name="Log_Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Log_Copy" xml:space="preserve"><value>Copy log</value></data>
+  <data name="Log_CopyDiagnostics" xml:space="preserve"><value>Copy diagnostics</value></data>
+  <data name="Log_RestartAdb" xml:space="preserve"><value>Restart ADB</value></data>
+  <data name="Log_OpenFolder" xml:space="preserve"><value>Open log folder</value></data>
+  <data name="Log_ExportDiagnostics" xml:space="preserve"><value>Export diagnostics</value></data>
+  <data name="Log_ReportFilter" xml:space="preserve"><value>Text report (*.txt)|*.txt|All files (*.*)|*.*</value></data>
+  <data name="Log_ReportExported" xml:space="preserve"><value>Diagnostic report exported.</value></data>
+  <data name="Log_ReportExportFailed" xml:space="preserve"><value>Could not export the diagnostic report: {0}</value></data>
+  <data name="Log_OpenFolderFailed" xml:space="preserve"><value>Could not open the log folder: {0}</value></data>
+  <data name="Log_AdbRestartAttempt" xml:space="preserve"><value>Restarting the ADB service.</value></data>
+  <data name="Log_AdbRestartFailed" xml:space="preserve"><value>Could not restart the ADB service.</value></data>
+  <data name="Log_AdbRestartError" xml:space="preserve"><value>Error while restarting ADB: {0}</value></data>
+  <data name="Log_AdbRestartSuccess" xml:space="preserve"><value>ADB service restarted.</value></data>
+  <data name="Log_DiagnosticsCopied" xml:space="preserve"><value>Diagnostics copied to the clipboard.</value></data>
+  <data name="Controller_None" xml:space="preserve"><value>No controller detected.</value></data>
+  <data name="Controller_Found" xml:space="preserve"><value>Controllers detected ({0}): {1}</value></data>
+  <data name="Log_ControllerDetectFailed" xml:space="preserve"><value>Could not detect controllers: {0}</value></data>
+  <data name="Ps5_a" xml:space="preserve"><value>Cross</value></data>
+  <data name="Ps5_b" xml:space="preserve"><value>Circle</value></data>
+  <data name="Ps5_x" xml:space="preserve"><value>Square</value></data>
+  <data name="Ps5_y" xml:space="preserve"><value>Triangle</value></data>
+  <data name="Ps5_back" xml:space="preserve"><value>Create</value></data>
+  <data name="Ps5_guide" xml:space="preserve"><value>PS</value></data>
+  <data name="Ps5_start" xml:space="preserve"><value>Options</value></data>
+  <data name="Ps5_leftstick" xml:space="preserve"><value>L3</value></data>
+  <data name="Ps5_rightstick" xml:space="preserve"><value>R3</value></data>
+  <data name="Ps5_leftshoulder" xml:space="preserve"><value>L1</value></data>
+  <data name="Ps5_rightshoulder" xml:space="preserve"><value>R1</value></data>
+  <data name="Ps5_dpup" xml:space="preserve"><value>D-pad up</value></data>
+  <data name="Ps5_dpdown" xml:space="preserve"><value>D-pad down</value></data>
+  <data name="Ps5_dpleft" xml:space="preserve"><value>D-pad left</value></data>
+  <data name="Ps5_dpright" xml:space="preserve"><value>D-pad right</value></data>
+  <data name="Profile_LowLatency" xml:space="preserve"><value>Low latency (PS Remote Play)</value></data>
+  <data name="Profile_HighQuality" xml:space="preserve"><value>High quality</value></data>
+  <data name="Profiles_Title" xml:space="preserve"><value>Profiles</value></data>
+  <data name="Profiles_Help" xml:space="preserve"><value>A profile is a named set of settings. Apply it to change them all at once.</value></data>
+  <data name="Profiles_Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Profiles_Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Profiles_SaveHeader" xml:space="preserve"><value>Save current settings as a profile</value></data>
+  <data name="Profiles_NamePlaceholder" xml:space="preserve"><value>Profile name</value></data>
+  <data name="Profiles_SaveAs" xml:space="preserve"><value>Save profile</value></data>
+  <data name="Profiles_Active" xml:space="preserve"><value>Active profile: {0}</value></data>
+  <data name="Profiles_Applied" xml:space="preserve"><value>Profile “{0}” applied.</value></data>
+  <data name="Profiles_Saved" xml:space="preserve"><value>Profile “{0}” saved.</value></data>
+  <data name="Profiles_Deleted" xml:space="preserve"><value>Profile “{0}” deleted.</value></data>
+  <data name="Profiles_NameReserved" xml:space="preserve"><value>“{0}” is the name of a built-in profile. Choose another name.</value></data>
+  <data name="Update_Available" xml:space="preserve"><value>CableCast {0} is available (installed version: {1}). Your settings and profiles will be kept.</value></data>
+  <data name="Update_Download" xml:space="preserve"><value>Download</value></data>
+  <data name="Update_Dismiss" xml:space="preserve"><value>Dismiss</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>Downloading update… {0}%</value></data>
+  <data name="Update_Ready" xml:space="preserve"><value>Update downloaded. Select “Upgrade” to close CableCast and install it while keeping your settings and profiles.</value></data>
+  <data name="Update_Upgrade" xml:space="preserve"><value>Upgrade</value></data>
+  <data name="Update_Install" xml:space="preserve"><value>Install</value></data>
+  <data name="Update_Failed" xml:space="preserve"><value>Download failed. Check your connection and try again.</value></data>
+  <data name="Update_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Log_UpdateAvailable" xml:space="preserve"><value>Update available: {0}.</value></data>
+  <data name="Log_UpdateCheckFailed" xml:space="preserve"><value>Update check failed (you may be offline): {0}</value></data>
+  <data name="Err_ScrcpyMissing" xml:space="preserve"><value>scrcpy was not found in “{0}”. Reinstall the app.</value></data>
+  <data name="Err_StartFailed" xml:space="preserve"><value>Could not start scrcpy: {0}</value></data>
+  <data name="Err_StopFailed" xml:space="preserve"><value>Could not stop scrcpy: {0}</value></data>
+  <data name="Err_ScrcpyExit" xml:space="preserve"><value>scrcpy exited with an error (code {0}). Open the log for details.</value></data>
+  <data name="Err_InvalidSettings" xml:space="preserve"><value>One or more mirroring settings are invalid. Restore the defaults or change the resolution, FPS, and bitrate.</value></data>
+  <data name="Err_AoaNeedsUsb" xml:space="preserve"><value>AOA gamepad mode requires a USB cable. Connect the phone over USB or choose UHID.</value></data>
+  <data name="Err_Unauthorized" xml:space="preserve"><value>This PC is not authorized by the phone. Unlock it and tap “Allow” on the USB debugging prompt.</value></data>
+  <data name="Err_Offline" xml:space="preserve"><value>The phone is offline. Unplug and reconnect the cable, then try again.</value></data>
+  <data name="Err_NoDevice" xml:space="preserve"><value>No phone found. Check the cable and make sure USB debugging is enabled.</value></data>
+  <data name="Err_Disconnected" xml:space="preserve"><value>The phone was disconnected during mirroring.</value></data>
+  <data name="Err_AdbDaemon" xml:space="preserve"><value>The ADB service is not responding. Try again in a few seconds; the app restarts it automatically.</value></data>
+  <data name="Err_ServerConnection" xml:space="preserve"><value>Could not connect to the phone. Unplug and reconnect the cable, then try again.</value></data>
+  <data name="Err_Uhid" xml:space="preserve"><value>UHID gamepad mode is unavailable on this phone. Try AOA over USB (it may not work during mirroring on Windows) or disable the gamepad.</value></data>
+  <data name="Err_Aoa" xml:space="preserve"><value>Could not use AOA gamepad mode. On Windows, it may not work during mirroring because ADB already has the USB device open. Try UHID or disable the gamepad.</value></data>
+  <data name="Err_Encoder" xml:space="preserve"><value>The phone could not encode video with these settings. Lower the resolution, FPS, or bitrate.</value></data>
+  <data name="Err_InjectEvents" xml:space="preserve"><value>The phone rejected commands from the PC. Some models require “USB debugging (Security settings)” in Developer options.</value></data>
+  <data name="Err_Gamepad" xml:space="preserve"><value>The phone did not accept gamepad forwarding. Check the selected mode and try the other available mode.</value></data>
+  <data name="Xiaomi_Unauthorized" xml:space="preserve"><value>Xiaomi/Redmi/POCO device not authorized. Unlock the phone and tap “Allow” on the USB debugging prompt. If it does not appear, unplug and reconnect the cable; if needed, revoke USB debugging authorizations and try again. Some models also require “USB debugging (Security settings)” for keyboard and mouse input; a reboot may be needed after enabling it.</value></data>
+  <data name="Xiaomi_UsbDebuggingOff" xml:space="preserve"><value>Windows detected a Xiaomi/Redmi/POCO device. Make sure “USB debugging” is enabled and the cable supports data. Some models may also require “USB debugging (Security settings)” to forward input.</value></data>
+  <data name="Xiaomi_Offline" xml:space="preserve"><value>Xiaomi device detected but offline. Unlock the screen, use a direct USB port, and temporarily close other tools that exclusively use ADB.</value></data>
+  <data name="Xiaomi_NoDevice" xml:space="preserve"><value>Windows detected a Xiaomi device, but ADB did not. Check File transfer, USB debugging, and MIUI/HyperOS security permissions.</value></data>
+  <data name="Xiaomi_Default" xml:space="preserve"><value>Xiaomi/Redmi/POCO device detected. Keep the phone unlocked during first authorization; available settings and restrictions vary by model and MIUI/HyperOS version.</value></data>
+  <data name="Xiaomi_InjectEvents" xml:space="preserve"><value>The phone rejected input events (INJECT_EVENTS). Some Xiaomi devices require “USB debugging (Security settings)” in Developer options; the scrcpy project notes that a reboot may be required.</value></data>
+  <data name="Xiaomi_Uhid" xml:space="preserve"><value>The UHID gamepad was not initialized. scrcpy notes that UHID may not work on some Android versions or devices; try AOA over USB or disable the gamepad.</value></data>
+  <data name="Xiaomi_HyperOs" xml:space="preserve"><value>HyperOS {0} detected. CableCast cannot determine which permissions are available on this model; check Developer options and messages shown on the phone.</value></data>
+  <data name="Diag_Adb" xml:space="preserve"><value>ADB: {0}</value></data>
+  <data name="Diag_Device" xml:space="preserve"><value>Device: {0}</value></data>
+  <data name="Diag_UsbAuthorization" xml:space="preserve"><value>USB authorization: {0}</value></data>
+  <data name="Diag_Scrcpy" xml:space="preserve"><value>scrcpy: {0}</value></data>
+  <data name="Diag_Controller" xml:space="preserve"><value>Controller: {0}</value></data>
+  <data name="Diag_ControllerMode" xml:space="preserve"><value>UHID/AOA mode: {0}</value></data>
+  <data name="Diag_Profile" xml:space="preserve"><value>Active profile: {0}</value></data>
+  <data name="Diag_NotAvailable" xml:space="preserve"><value>unavailable</value></data>
+  <data name="Diag_Available" xml:space="preserve"><value>available</value></data>
+  <data name="Diag_Connected" xml:space="preserve"><value>connected</value></data>
+  <data name="Diag_Unauthorized" xml:space="preserve"><value>unauthorized</value></data>
+  <data name="Diag_Offline" xml:space="preserve"><value>offline</value></data>
+  <data name="Diag_NotConnected" xml:space="preserve"><value>not connected</value></data>
+  <data name="Diag_Unknown" xml:space="preserve"><value>unknown</value></data>
+  <data name="Diag_Authorized" xml:space="preserve"><value>authorized</value></data>
+  <data name="Diag_Pending" xml:space="preserve"><value>awaiting authorization on phone</value></data>
+  <data name="Diag_DebuggingOff" xml:space="preserve"><value>USB debugging is off</value></data>
+  <data name="Diag_NotApplicable" xml:space="preserve"><value>not applicable</value></data>
+  <data name="Diag_Running" xml:space="preserve"><value>running</value></data>
+  <data name="Diag_Starting" xml:space="preserve"><value>starting</value></data>
+  <data name="Diag_Stopping" xml:space="preserve"><value>stopping</value></data>
+  <data name="Diag_Stopped" xml:space="preserve"><value>stopped</value></data>
+  <data name="Diag_Disabled" xml:space="preserve"><value>disabled</value></data>
+  <data name="Diag_Detected" xml:space="preserve"><value>detected</value></data>
+  <data name="Diag_NotDetected" xml:space="preserve"><value>not detected</value></data>
+  <data name="Diag_Configured" xml:space="preserve"><value>enabled (hardware not checked)</value></data>
+  <data name="Diag_PhoneState" xml:space="preserve"><value>Phone state: {0}</value></data>
+  <data name="Diag_Manufacturer" xml:space="preserve"><value>Manufacturer: {0}</value></data>
+  <data name="Diag_Android" xml:space="preserve"><value>Android: {0}</value></data>
+  <data name="Diag_Miui" xml:space="preserve"><value>MIUI: {0}</value></data>
+  <data name="Diag_HyperOs" xml:space="preserve"><value>HyperOS: {0}</value></data>
+  <data name="Diag_Compatibility" xml:space="preserve"><value>Compatibility: {0}</value></data>
+  <data name="Diag_Detail" xml:space="preserve"><value>Details: {0}</value></data>
+  <data name="Diag_Resolution" xml:space="preserve"><value>Maximum resolution: {0}</value></data>
+  <data name="Diag_Performance" xml:space="preserve"><value>Maximum FPS: {0}  Bitrate: {1} Mbit/s</value></data>
+  <data name="Diag_Audio" xml:space="preserve"><value>Audio: {0}  Screen off: {1}  Stay awake: {2}</value></data>
+  <data name="Diag_Window" xml:space="preserve"><value>Always on top: {0}  Fullscreen: {1}</value></data>
+  <data name="Diag_Gamepad" xml:space="preserve"><value>Gamepad: {0}</value></data>
+  <data name="Diag_RecentLog" xml:space="preserve"><value>--- Recent log ---</value></data>
+  <data name="Diag_AppVersion" xml:space="preserve"><value>{0} version {1}</value></data>
+  <data name="Diag_ScrcpyVersion" xml:space="preserve"><value>scrcpy {0}</value></data>
+  <data name="Diag_OS" xml:space="preserve"><value>Operating system: {0}</value></data>
+  <data name="Diag_DotNet" xml:space="preserve"><value>.NET: {0}</value></data>
+  <data name="Diag_Date" xml:space="preserve"><value>Date: {0:yyyy-MM-dd HH:mm:ss}</value></data>
+  <data name="Diag_DeviceDetails" xml:space="preserve"><value>Device: {0} (USB: {1})</value></data>
+  <data name="Diag_Yes" xml:space="preserve"><value>yes</value></data>
+  <data name="Diag_No" xml:space="preserve"><value>no</value></data>
+  <data name="Diag_Original" xml:space="preserve"><value>original</value></data>
+  <data name="Log_Starting" xml:space="preserve"><value>Starting mirroring for {0}…</value></data>
+  <data name="Log_Stopped" xml:space="preserve"><value>Mirroring stopped.</value></data>
+  <data name="Log_ClosedByUser" xml:space="preserve"><value>The mirroring window was closed.</value></data>
+  <data name="Log_PhoneLost" xml:space="preserve"><value>The phone is no longer ready; stopping mirroring.</value></data>
+  <data name="Log_AdbConnectionAttempt" xml:space="preserve"><value>Started searching for Android devices with ADB.</value></data>
+  <data name="Log_AdbError" xml:space="preserve"><value>ADB error: {0}</value></data>
+  <data name="Log_DeviceConnected" xml:space="preserve"><value>Android device ready: {0}.</value></data>
+  <data name="Log_DeviceDisconnected" xml:space="preserve"><value>The Android device is no longer ready.</value></data>
+  <data name="Log_DeviceSelected" xml:space="preserve"><value>Selected device: {0}.</value></data>
+  <data name="Log_DeviceChangedStopMirror" xml:space="preserve"><value>The selected device changed; stopping mirroring before switching phones.</value></data>
+  <data name="Log_ControllerMode" xml:space="preserve"><value>Selected controller mode: {0}.</value></data>
+  <data name="Log_SettingsCorrupt" xml:space="preserve"><value>The settings file could not be read; using defaults ({0}).</value></data>
+  <data name="Log_SettingsSaveFailed" xml:space="preserve"><value>Could not save settings: {0}</value></data>
+  <data name="Log_UpdateDownloadFailed" xml:space="preserve"><value>Update download failed: {0}</value></data>
+  <data name="Phones_Title" xml:space="preserve"><value>How to enable USB debugging</value></data>
+  <data name="Phones_Intro" xml:space="preserve"><value>This setting is hidden and its name varies by brand. Choose your phone and follow the steps.</value></data>
+  <data name="Phones_Pick" xml:space="preserve"><value>Phone brand</value></data>
+  <data name="Phones_Tip" xml:space="preserve"><value>Tip: search for “developer” in the Settings search bar.</value></data>
+  <data name="Phones_Common" xml:space="preserve"><value>After enabling USB debugging</value></data>
+  <data name="Phones_CommonSteps" xml:space="preserve"><value>Connect the phone to the PC with a data-capable cable (not charging only).
+If prompted, choose “File transfer”.
+The phone will show “Allow USB debugging?”: check “Always allow” and confirm.
+CableCast should show “Ready” on its home screen.</value></data>
+  <data name="Phones_Brand_xiaomi" xml:space="preserve"><value>Xiaomi / Redmi / POCO</value></data>
+  <data name="Phones_Steps_xiaomi" xml:space="preserve"><value>Go to Settings → About phone.
+Tap “MIUI version” 7 times (on HyperOS: “OS version” or “HyperOS version”).
+Go to Settings → Additional settings → Developer options (not in the main menu).
+Enable “USB debugging”.
+Also enable “USB debugging (Security settings)”: without it, keyboard, mouse, and controller input may not work. A Mi account sign-in and SIM card may be required.
+Enable “Install via USB” if available.</value></data>
+  <data name="Phones_Brand_samsung" xml:space="preserve"><value>Samsung</value></data>
+  <data name="Phones_Steps_samsung" xml:space="preserve"><value>Go to Settings → About phone → Software information.
+Tap “Build number” 7 times.
+Go back; “Developer options” is near the bottom of Settings.
+Enable “USB debugging”.</value></data>
+  <data name="Phones_Brand_pixel" xml:space="preserve"><value>Google Pixel / Motorola / Sony / Nothing</value></data>
+  <data name="Phones_Steps_pixel" xml:space="preserve"><value>Go to Settings → About phone.
+Tap “Build number” 7 times.
+Go to Settings → System → Developer options.
+Enable “USB debugging”.</value></data>
+  <data name="Phones_Brand_oneplus" xml:space="preserve"><value>OnePlus</value></data>
+  <data name="Phones_Steps_oneplus" xml:space="preserve"><value>Go to Settings → About device.
+Tap “Build number” 7 times.
+Go to Settings → System → Developer options.
+Enable “USB debugging”.</value></data>
+  <data name="Phones_Brand_oppo" xml:space="preserve"><value>OPPO / Realme</value></data>
+  <data name="Phones_Steps_oppo" xml:space="preserve"><value>Go to Settings → About device → Version.
+Tap “Build number” 7 times.
+Go to Settings → Additional settings → Developer options.
+Enable “USB debugging”.</value></data>
+  <data name="Phones_Brand_vivo" xml:space="preserve"><value>Vivo / iQOO</value></data>
+  <data name="Phones_Steps_vivo" xml:space="preserve"><value>Go to Settings → About phone → Software information.
+Tap “Build number” 7 times.
+Go to Settings → System (or More settings) → Developer options.
+Enable “USB debugging”.</value></data>
+  <data name="Phones_Brand_huawei" xml:space="preserve"><value>Huawei / Honor</value></data>
+  <data name="Phones_Steps_huawei" xml:space="preserve"><value>Go to Settings → About phone.
+Tap “Build number” 7 times.
+Go to Settings → System &amp; updates → Developer options.
+Enable “USB debugging”. If prompted for a USB mode, choose “Transfer files”.</value></data>
+  <data name="Phones_Brand_other" xml:space="preserve"><value>Other brand</value></data>
+  <data name="Phones_Steps_other" xml:space="preserve"><value>Search for “About phone” in Settings.
+Tap “Build number” 7 times (or “Software version” or “MIUI version”).
+Find “Developer options” (often under System or Additional settings).
+Enable “USB debugging”.</value></data>
+  <data name="App_ErrorRecoverable" xml:space="preserve"><value>A non-critical problem occurred. The app will continue running, but you may need to retry the last operation.</value></data>
+  <data name="App_ErrorRecoverableTitle" xml:space="preserve"><value>CableCast - Recoverable error</value></data>
+  <data name="App_ErrorCritical" xml:space="preserve"><value>A critical error occurred. CableCast will close to avoid leaving the application in an inconsistent state.</value></data>
+  <data name="App_ErrorCriticalTitle" xml:space="preserve"><value>CableCast - Critical error</value></data>
+  <data name="App_StartupFailed" xml:space="preserve"><value>CableCast cannot start because application state is unavailable.</value></data>
+  <data name="App_StartupFailedTitle" xml:space="preserve"><value>CableCast - Startup stopped</value></data>
+</root>

@@ -11,6 +11,7 @@ namespace CableCast.Services;
 public sealed class SettingsFile
 {
     public int Version { get; set; } = 1;
+    public string Language { get; set; } = "it";
     public string Theme { get; set; } = "Dark";
     public bool CheckUpdates { get; set; } = true;
     public string DismissedUpdateVersion { get; set; } = "";
@@ -50,6 +51,16 @@ public sealed class ProfileStore : IDisposable
 
     /// <summary>Tema dell'app ("Dark" o "Light"), salvato in settings.json.</summary>
     public string Theme { get; private set; } = "Dark";
+    public string Language { get; private set; } = Loc.Language;
+
+    public void SetLanguage(string language)
+    {
+        language = Loc.NormalizeLanguage(language);
+        if (language == Language) return;
+        Language = language;
+        Loc.SetLanguage(language);
+        Save();
+    }
 
     public void SetTheme(string theme)
     {
@@ -133,6 +144,8 @@ public sealed class ProfileStore : IDisposable
         }
 
         Theme = file?.Theme == "Light" ? "Light" : "Dark";
+        Language = Loc.NormalizeLanguage(file?.Language ?? Loc.Language);
+        Loc.SetLanguage(Language);
         CheckUpdates = file?.CheckUpdates ?? true;
         DismissedUpdateVersion = file?.DismissedUpdateVersion ?? "";
 
@@ -238,6 +251,7 @@ public sealed class ProfileStore : IDisposable
             {
                 var file = new SettingsFile
                 {
+                    Language = Language,
                     Theme = Theme,
                     CheckUpdates = CheckUpdates,
                     DismissedUpdateVersion = DismissedUpdateVersion,

@@ -7,23 +7,58 @@ namespace CableCast.Services;
 public static class DiagnosticsBuilder
 {
     public static string Build(DeviceStatus status, MirrorSettings s, string activeProfile, string logText, int maxLogLines = 100,
-        AdbDeviceInfo? deviceInfo = null)
+        AdbDeviceInfo? deviceInfo = null, MirrorState mirrorState = MirrorState.Stopped, bool? controllerDetected = null)
     {
         var sb = new StringBuilder();
-        sb.AppendLine($"{AppInfo.Name} {AppInfo.Version}");
-        sb.AppendLine($"scrcpy {AppInfo.ScrcpyVersion}");
-        sb.AppendLine($"OS: {System.Runtime.InteropServices.RuntimeInformation.OSDescription}");
-        sb.AppendLine($".NET: {Environment.Version}");
-        sb.AppendLine($"Data: {DateTime.Now:yyyy-MM-dd HH:mm:ss}");
+        sb.AppendLine(Loc.Format("Diag_AppVersion", AppInfo.Name, AppInfo.Version));
+        sb.AppendLine(Loc.Format("Diag_ScrcpyVersion", AppInfo.ScrcpyVersion));
+        sb.AppendLine(Loc.Format("Diag_OS", System.Runtime.InteropServices.RuntimeInformation.OSDescription));
+        sb.AppendLine(Loc.Format("Diag_DotNet", Environment.Version));
+        sb.AppendLine(Loc.Format("Diag_Date", DateTime.Now));
         sb.AppendLine();
-        sb.AppendLine($"Stato telefono: {status.State}");
+        sb.AppendLine(Loc.Format("Diag_Adb", Loc.Get(status.State == DeviceState.AdbUnavailable
+            ? "Diag_NotAvailable" : "Diag_Available")));
+        sb.AppendLine(Loc.Format("Diag_Device", Loc.Get(status.State switch
+        {
+            DeviceState.Ready => "Diag_Connected",
+            DeviceState.Unauthorized => "Diag_Unauthorized",
+            DeviceState.Offline => "Diag_Offline",
+            DeviceState.UsbDebuggingOff or DeviceState.NoDevice => "Diag_NotConnected",
+            _ => "Diag_Unknown",
+        })));
+        sb.AppendLine(Loc.Format("Diag_UsbAuthorization", Loc.Get(status.State switch
+        {
+            DeviceState.Ready => "Diag_Authorized",
+            DeviceState.Unauthorized => "Diag_Pending",
+            DeviceState.UsbDebuggingOff => "Diag_DebuggingOff",
+            DeviceState.NoDevice or DeviceState.Offline => "Diag_NotApplicable",
+            _ => "Diag_Unknown",
+        })));
+        sb.AppendLine(Loc.Format("Diag_Scrcpy", Loc.Get(mirrorState == MirrorState.Running
+            ? "Diag_Running" : mirrorState == MirrorState.Starting
+                ? "Diag_Starting" : mirrorState == MirrorState.Stopping
+                    ? "Diag_Stopping" : "Diag_Stopped")));
+        sb.AppendLine(Loc.Format("Diag_Controller", Loc.Get(controllerDetected switch
+        {
+            true => "Diag_Detected",
+            false => "Diag_NotDetected",
+            _ => s.Gamepad == GamepadMode.Disabled ? "Diag_Disabled" : "Diag_Configured",
+        })));
+        sb.AppendLine(Loc.Format("Diag_ControllerMode", Loc.Get(s.Gamepad switch
+        {
+            GamepadMode.Uhid => "Gamepad_Uhid",
+            GamepadMode.Aoa => "Gamepad_Aoa",
+            _ => "Gamepad_Disabled",
+        })));
+        sb.AppendLine(Loc.Format("Diag_PhoneState", status.State));
         if (status.Device is { } d)
         {
-            sb.AppendLine($"Dispositivo: {d.Model ?? deviceInfo?.Model ?? "?"} (USB: {(d.IsUsb ? "sì" : "no")})");
-            sb.AppendLine($"Produttore: {deviceInfo?.Manufacturer ?? d.Manufacturer ?? "?"}");
-            sb.AppendLine($"Android: {deviceInfo?.AndroidVersion ?? d.AndroidVersion ?? "?"}");
-            sb.AppendLine($"MIUI: {deviceInfo?.MiuiVersion ?? d.MiuiVersion ?? "n/d"}");
-            sb.AppendLine($"HyperOS: {deviceInfo?.HyperOsVersion ?? d.HyperOsVersion ?? "n/d"}");
+            sb.AppendLine(Loc.Format("Diag_DeviceDetails", d.Model ?? deviceInfo?.Model ?? "?",
+                Loc.Get(d.IsUsb ? "Diag_Yes" : "Diag_No")));
+            sb.AppendLine(Loc.Format("Diag_Manufacturer", deviceInfo?.Manufacturer ?? d.Manufacturer ?? "?"));
+            sb.AppendLine(Loc.Format("Diag_Android", deviceInfo?.AndroidVersion ?? d.AndroidVersion ?? "?"));
+            sb.AppendLine(Loc.Format("Diag_Miui", deviceInfo?.MiuiVersion ?? d.MiuiVersion ?? Loc.Get("Diag_NotAvailable")));
+            sb.AppendLine(Loc.Format("Diag_HyperOs", deviceInfo?.HyperOsVersion ?? d.HyperOsVersion ?? Loc.Get("Diag_NotAvailable")));
         }
         var diagnosticDevice = status.Device is { } currentDevice
             ? currentDevice with
@@ -37,7 +72,7 @@ public static class DiagnosticsBuilder
             || XiaomiCompatibility.IsXiaomiFamily(null, diagnosticDevice?.Product)
             || XiaomiCompatibility.IsXiaomiFamily(null, status.Detail);
         var compat = XiaomiCompatibility.Diagnostic(diagnosticDevice, status, status.Detail);
-        if (!string.IsNullOrEmpty(compat)) sb.AppendLine($"Compatibilità: {compat}");
+        if (!string.IsNullOrEmpty(compat)) sb.AppendLine(Loc.Format("Diag_Compatibility", compat));
         if (isXiaomi && logText.Contains("INJECT_EVENTS", StringComparison.OrdinalIgnoreCase))
             sb.AppendLine(Loc.Get("Xiaomi_InjectEvents"));
         if (isXiaomi && logText.Contains("UHID", StringComparison.OrdinalIgnoreCase)
@@ -46,16 +81,21 @@ public static class DiagnosticsBuilder
             sb.AppendLine(Loc.Get("Xiaomi_Uhid"));
         if (isXiaomi && !string.IsNullOrWhiteSpace(deviceInfo?.HyperOsVersion))
             sb.AppendLine(Loc.Format("Xiaomi_HyperOs", deviceInfo.HyperOsVersion));
-        if (!string.IsNullOrWhiteSpace(status.Detail)) sb.AppendLine($"Dettaglio: {status.Detail}");
+        if (!string.IsNullOrWhiteSpace(status.Detail)) sb.AppendLine(Loc.Format("Diag_Detail", status.Detail));
         sb.AppendLine();
-        sb.AppendLine($"Profilo attivo: {activeProfile}");
-        sb.AppendLine($"Risoluzione max: {(s.MaxSize == 0 ? "originale" : s.MaxSize.ToString())}");
-        sb.AppendLine($"FPS max: {s.MaxFps}  Bitrate: {s.VideoBitRateMbit} Mbit/s");
-        sb.AppendLine($"Audio: {s.AudioEnabled}  Schermo spento: {s.TurnScreenOff}  Sempre acceso: {s.StayAwake}");
-        sb.AppendLine($"Sempre in primo piano: {s.AlwaysOnTop}  Schermo intero: {s.Fullscreen}");
-        sb.AppendLine($"Gamepad: {s.Gamepad}");
+        sb.AppendLine(Loc.Format("Diag_Profile", activeProfile));
+        sb.AppendLine(Loc.Format("Diag_Resolution", s.MaxSize == 0 ? Loc.Get("Diag_Original") : s.MaxSize.ToString()));
+        sb.AppendLine(Loc.Format("Diag_Performance", s.MaxFps, s.VideoBitRateMbit));
+        sb.AppendLine(Loc.Format("Diag_Audio", YesNo(s.AudioEnabled), YesNo(s.TurnScreenOff), YesNo(s.StayAwake)));
+        sb.AppendLine(Loc.Format("Diag_Window", YesNo(s.AlwaysOnTop), YesNo(s.Fullscreen)));
+        sb.AppendLine(Loc.Format("Diag_Gamepad", Loc.Get(s.Gamepad switch
+        {
+            GamepadMode.Uhid => "Gamepad_Uhid",
+            GamepadMode.Aoa => "Gamepad_Aoa",
+            _ => "Gamepad_Disabled",
+        })));
         sb.AppendLine();
-        sb.AppendLine("--- Log recente ---");
+        sb.AppendLine(Loc.Get("Diag_RecentLog"));
         var lines = logText.Split(new[] { "\r\n", "\n" }, StringSplitOptions.RemoveEmptyEntries);
         foreach (var l in lines.Skip(Math.Max(0, lines.Length - maxLogLines)))
         {
@@ -66,4 +106,6 @@ public static class DiagnosticsBuilder
         }
         return sb.ToString();
     }
+
+    private static string YesNo(bool value) => Loc.Get(value ? "Diag_Yes" : "Diag_No");
 }

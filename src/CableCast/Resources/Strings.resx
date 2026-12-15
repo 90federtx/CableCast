@@ -128,9 +128,19 @@
   <data name="Log_SettingsSaveFailed" xml:space="preserve"><value>Impossibile salvare le impostazioni: {0}</value></data>
   <data name="Log_DiagnosticsCopied" xml:space="preserve"><value>Diagnostica copiata negli appunti.</value></data>
   <data name="Log_CopyDiagnostics" xml:space="preserve"><value>Copia diagnostica</value></data>
+  <data name="Log_RestartAdb" xml:space="preserve"><value>Riavvia ADB</value></data>
+  <data name="Log_OpenFolder" xml:space="preserve"><value>Apri cartella log</value></data>
+  <data name="Log_ExportDiagnostics" xml:space="preserve"><value>Esporta diagnostica</value></data>
+  <data name="Log_ReportFilter" xml:space="preserve"><value>Report di testo (*.txt)|*.txt|Tutti i file (*.*)|*.*</value></data>
+  <data name="Log_ReportExported" xml:space="preserve"><value>Report diagnostico esportato.</value></data>
+  <data name="Log_ReportExportFailed" xml:space="preserve"><value>Impossibile esportare il report diagnostico: {0}</value></data>
+  <data name="Log_OpenFolderFailed" xml:space="preserve"><value>Impossibile aprire la cartella dei log: {0}</value></data>
+  <data name="Log_AdbRestartSuccess" xml:space="preserve"><value>Servizio ADB riavviato.</value></data>
   <data name="Theme_Light" xml:space="preserve"><value>Giorno</value></data>
   <data name="Theme_Dark" xml:space="preserve"><value>Notte</value></data>
   <data name="Settings_ThemeTitle" xml:space="preserve"><value>Aspetto</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Lingua dell'applicazione</value></data>
+  <data name="Settings_LanguageRestart" xml:space="preserve"><value>La lingua scelta sarà applicata al prossimo avvio dell'app.</value></data>
   <data name="Settings_Theme" xml:space="preserve"><value>Tema (Giorno / Notte)</value></data>
   <data name="Settings_ControllerTitle" xml:space="preserve"><value>Controller come PS5</value></data>
   <data name="Settings_ControllerAsPs5" xml:space="preserve"><value>Tratta qualsiasi controller come un controller PS5</value></data>
@@ -231,4 +241,58 @@ Attiva «Debug USB».</value></data>
   <data name="Xiaomi_InjectEvents" xml:space="preserve"><value>Il telefono ha rifiutato l'invio degli eventi di input (INJECT_EVENTS). Su alcuni dispositivi Xiaomi occorre attivare «Debug USB (Impostazioni sicurezza)» nelle Opzioni sviluppatore; il progetto scrcpy segnala che può essere necessario riavviare il telefono.</value></data>
   <data name="Xiaomi_Uhid" xml:space="preserve"><value>Il gamepad UHID non è stato inizializzato. scrcpy indica che UHID può non funzionare su alcune versioni Android o dispositivi; prova AOA via USB oppure disattiva il gamepad.</value></data>
   <data name="Xiaomi_HyperOs" xml:space="preserve"><value>Rilevata HyperOS {0}. CableCast non può determinare automaticamente quali autorizzazioni siano disponibili sul modello: controlla le Opzioni sviluppatore e i messaggi mostrati dal telefono.</value></data>
+  <data name="Diag_Adb" xml:space="preserve"><value>ADB: {0}</value></data>
+  <data name="Diag_Device" xml:space="preserve"><value>Dispositivo: {0}</value></data>
+  <data name="Diag_UsbAuthorization" xml:space="preserve"><value>Autorizzazione USB: {0}</value></data>
+  <data name="Diag_Scrcpy" xml:space="preserve"><value>scrcpy: {0}</value></data>
+  <data name="Diag_Controller" xml:space="preserve"><value>Controller: {0}</value></data>
+  <data name="Diag_ControllerMode" xml:space="preserve"><value>Modalità UHID/AOA: {0}</value></data>
+  <data name="Diag_Profile" xml:space="preserve"><value>Profilo attivo: {0}</value></data>
+  <data name="Diag_NotAvailable" xml:space="preserve"><value>non disponibile</value></data>
+  <data name="Diag_Available" xml:space="preserve"><value>disponibile</value></data>
+  <data name="Diag_Connected" xml:space="preserve"><value>connesso</value></data>
+  <data name="Diag_Unauthorized" xml:space="preserve"><value>non autorizzato</value></data>
+  <data name="Diag_Offline" xml:space="preserve"><value>offline</value></data>
+  <data name="Diag_NotConnected" xml:space="preserve"><value>non connesso</value></data>
+  <data name="Diag_Unknown" xml:space="preserve"><value>sconosciuto</value></data>
+  <data name="Diag_Authorized" xml:space="preserve"><value>autorizzato</value></data>
+  <data name="Diag_Pending" xml:space="preserve"><value>in attesa di autorizzazione sul telefono</value></data>
+  <data name="Diag_DebuggingOff" xml:space="preserve"><value>debug USB disattivato</value></data>
+  <data name="Diag_NotApplicable" xml:space="preserve"><value>non applicabile</value></data>
+  <data name="Diag_Running" xml:space="preserve"><value>in esecuzione</value></data>
+  <data name="Diag_Starting" xml:space="preserve"><value>in avvio</value></data>
+  <data name="Diag_Stopping" xml:space="preserve"><value>in arresto</value></data>
+  <data name="Diag_Stopped" xml:space="preserve"><value>fermo</value></data>
+  <data name="Diag_Disabled" xml:space="preserve"><value>disattivato</value></data>
+  <data name="Diag_Detected" xml:space="preserve"><value>rilevato</value></data>
+  <data name="Diag_NotDetected" xml:space="preserve"><value>non rilevato</value></data>
+  <data name="Diag_Configured" xml:space="preserve"><value>attivo (hardware non verificato)</value></data>
+  <data name="Diag_PhoneState" xml:space="preserve"><value>Stato telefono: {0}</value></data>
+  <data name="Diag_Manufacturer" xml:space="preserve"><value>Produttore: {0}</value></data>
+  <data name="Diag_Android" xml:space="preserve"><value>Android: {0}</value></data>
+  <data name="Diag_Miui" xml:space="preserve"><value>MIUI: {0}</value></data>
+  <data name="Diag_HyperOs" xml:space="preserve"><value>HyperOS: {0}</value></data>
+  <data name="Diag_Compatibility" xml:space="preserve"><value>Compatibilità: {0}</value></data>
+  <data name="Diag_Detail" xml:space="preserve"><value>Dettaglio: {0}</value></data>
+  <data name="Diag_Resolution" xml:space="preserve"><value>Risoluzione max: {0}</value></data>
+  <data name="Diag_Performance" xml:space="preserve"><value>FPS max: {0}  Bitrate: {1} Mbit/s</value></data>
+  <data name="Diag_Audio" xml:space="preserve"><value>Audio: {0}  Schermo spento: {1}  Sempre acceso: {2}</value></data>
+  <data name="Diag_Window" xml:space="preserve"><value>Sempre in primo piano: {0}  Schermo intero: {1}</value></data>
+  <data name="Diag_Gamepad" xml:space="preserve"><value>Gamepad: {0}</value></data>
+  <data name="Diag_RecentLog" xml:space="preserve"><value>--- Log recente ---</value></data>
+  <data name="Diag_AppVersion" xml:space="preserve"><value>{0} versione {1}</value></data>
+  <data name="Diag_ScrcpyVersion" xml:space="preserve"><value>scrcpy {0}</value></data>
+  <data name="Diag_OS" xml:space="preserve"><value>Sistema operativo: {0}</value></data>
+  <data name="Diag_DotNet" xml:space="preserve"><value>.NET: {0}</value></data>
+  <data name="Diag_Date" xml:space="preserve"><value>Data: {0:yyyy-MM-dd HH:mm:ss}</value></data>
+  <data name="Diag_DeviceDetails" xml:space="preserve"><value>Dispositivo: {0} (USB: {1})</value></data>
+  <data name="Diag_Yes" xml:space="preserve"><value>sì</value></data>
+  <data name="Diag_No" xml:space="preserve"><value>no</value></data>
+  <data name="Diag_Original" xml:space="preserve"><value>originale</value></data>
+  <data name="App_ErrorRecoverable" xml:space="preserve"><value>Si è verificato un problema non critico. L'applicazione continuerà a funzionare, ma potrebbe essere necessario riprovare l'ultima operazione.</value></data>
+  <data name="App_ErrorRecoverableTitle" xml:space="preserve"><value>CableCast - Errore recuperabile</value></data>
+  <data name="App_ErrorCritical" xml:space="preserve"><value>Si è verificato un errore critico. CableCast verrà chiusa per evitare di lasciare lo stato dell'applicazione danneggiato.</value></data>
+  <data name="App_ErrorCriticalTitle" xml:space="preserve"><value>CableCast - Errore critico</value></data>
+  <data name="App_StartupFailed" xml:space="preserve"><value>CableCast non può essere avviata correttamente perché lo stato dell'applicazione non è disponibile.</value></data>
+  <data name="App_StartupFailedTitle" xml:space="preserve"><value>CableCast - Avvio interrotto</value></data>
 </root>

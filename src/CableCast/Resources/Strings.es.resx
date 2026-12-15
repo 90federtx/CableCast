@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Nav_Home" xml:space="preserve"><value>Teléfono</value></data>
+  <data name="Nav_Settings" xml:space="preserve"><value>Configuración</value></data>
+  <data name="Nav_Profiles" xml:space="preserve"><value>Perfiles</value></data>
+  <data name="Nav_Log" xml:space="preserve"><value>Registros</value></data>
+  <data name="Nav_About" xml:space="preserve"><value>Acerca de</value></data>
+  <data name="Nav_Phones" xml:space="preserve"><value>Guía del teléfono</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Abrir</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Salir</value></data>
+  <data name="Tray_StillRunning" xml:space="preserve"><value>{0} sigue ejecutándose en el área de notificación.</value></data>
+  <data name="About_Title" xml:space="preserve"><value>Acerca de</value></data>
+  <data name="About_Version" xml:space="preserve"><value>{0}, versión {1}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Muestra y controla tu teléfono Android en el PC mediante USB, pensado para jugar con un mando conectado al ordenador. scrcpy realiza el trabajo; esta aplicación ofrece una interfaz sencilla.</value></data>
+  <data name="About_Credits" xml:space="preserve"><value>Créditos</value></data>
+  <data name="About_ScrcpyLine" xml:space="preserve"><value>scrcpy {0} (Genymobile y colaboradores), licencia Apache 2.0. Incluido sin modificaciones desde la versión oficial.</value></data>
+  <data name="About_OtherCredits" xml:space="preserve"><value>Interfaz: WPF-UI (MIT) y CommunityToolkit.Mvvm (MIT). El texto completo de las licencias está en el archivo de avisos de terceros.</value></data>
+  <data name="About_OpenScrcpy" xml:space="preserve"><value>Web de scrcpy</value></data>
+  <data name="About_OpenNotices" xml:space="preserve"><value>Avisos de terceros</value></data>
+  <data name="About_OpenScrcpyLicense" xml:space="preserve"><value>Licencia de scrcpy</value></data>
+  <data name="About_OpenFailed" xml:space="preserve"><value>No se pudo abrir: {0}</value></data>
+  <data name="Home_Title" xml:space="preserve"><value>Tu teléfono</value></data>
+  <data name="Home_CheckNow" xml:space="preserve"><value>Comprobar ahora</value></data>
+  <data name="Home_OpenWizard" xml:space="preserve"><value>Guía paso a paso</value></data>
+  <data name="Home_Searching_Title" xml:space="preserve"><value>Buscando…</value></data>
+  <data name="Home_Searching_Text" xml:space="preserve"><value>Buscando el teléfono conectado.</value></data>
+  <data name="Home_AdbUnavailable_Title" xml:space="preserve"><value>Componente ADB no disponible</value></data>
+  <data name="Home_AdbUnavailable_Text" xml:space="preserve"><value>ADB, el componente que se comunica con el teléfono, no está disponible. Se volverá a intentar automáticamente; si el problema continúa, reinstala {0}. Detalles: {1}</value></data>
+  <data name="Home_NoDevice_Title" xml:space="preserve"><value>Teléfono no conectado</value></data>
+  <data name="Home_NoDevice_Text" xml:space="preserve"><value>Conecta el teléfono al PC con un cable USB que admita transferencia de datos (no solo carga).</value></data>
+  <data name="Home_UsbDebuggingOff_Title" xml:space="preserve"><value>Depuración USB desactivada</value></data>
+  <data name="Home_UsbDebuggingOff_Text" xml:space="preserve"><value>Windows detecta el teléfono ({0}), pero la depuración USB no está activada. Sigue la guía para activarla.</value></data>
+  <data name="Home_Unauthorized_Title" xml:space="preserve"><value>Teléfono no autorizado</value></data>
+  <data name="Home_Unauthorized_Text" xml:space="preserve"><value>Debería aparecer en el teléfono el aviso «¿Permitir depuración USB?». Marca «Permitir siempre desde este ordenador» y pulsa Permitir.</value></data>
+  <data name="Home_Offline_Title" xml:space="preserve"><value>El teléfono no responde</value></data>
+  <data name="Home_Offline_Text" xml:space="preserve"><value>Se detecta el teléfono, pero no responde (estado: {0}). Desconecta y vuelve a conectar el cable y desbloquea la pantalla.</value></data>
+  <data name="Home_Ready_Title" xml:space="preserve"><value>Listo</value></data>
+  <data name="Home_Ready_Text" xml:space="preserve"><value>{0} está conectado y listo.</value></data>
+  <data name="Home_SelectDevice" xml:space="preserve"><value>Dispositivo que se usará</value></data>
+  <data name="Home_Start" xml:space="preserve"><value>Iniciar duplicación</value></data>
+  <data name="Home_Stop" xml:space="preserve"><value>Detener duplicación</value></data>
+  <data name="Home_Starting" xml:space="preserve"><value>Iniciando…</value></data>
+  <data name="Home_Stopping" xml:space="preserve"><value>Deteniendo…</value></data>
+  <data name="Home_Running" xml:space="preserve"><value>Duplicación activa</value></data>
+  <data name="Wizard_Title" xml:space="preserve"><value>Activar la depuración USB</value></data>
+  <data name="Wizard_Intro" xml:space="preserve"><value>Solo hay que hacerlo una vez. Los nombres de los menús pueden variar según la marca del teléfono.</value></data>
+  <data name="Wizard_Step1_Title" xml:space="preserve"><value>1. Desbloquea las Opciones de desarrollador</value></data>
+  <data name="Wizard_Step1_Text" xml:space="preserve"><value>Ve a Ajustes › Información del teléfono (o del dispositivo) y pulsa 7 veces «Número de compilación» (en algunos teléfonos está en «Información de software»). Introduce tu PIN si se solicita.</value></data>
+  <data name="Wizard_Step2_Title" xml:space="preserve"><value>2. Activa la depuración USB</value></data>
+  <data name="Wizard_Step2_Text" xml:space="preserve"><value>Ve a Ajustes › Sistema › Opciones de desarrollador (o al final de Ajustes) y activa «Depuración USB».</value></data>
+  <data name="Wizard_Step3_Title" xml:space="preserve"><value>3. Conecta el cable y acepta</value></data>
+  <data name="Wizard_Step3_Text" xml:space="preserve"><value>Conecta el teléfono al PC. Cuando aparezca «¿Permitir depuración USB?», marca «Permitir siempre» y pulsa Permitir.</value></data>
+  <data name="Wizard_Step4_Title" xml:space="preserve"><value>4. Comprueba el modo USB</value></data>
+  <data name="Wizard_Step4_Text" xml:space="preserve"><value>Si no se encuentra el teléfono, abre las notificaciones, pulsa «Cargando este dispositivo por USB» y elige «Transferir archivos».</value></data>
+  <data name="Wizard_Status" xml:space="preserve"><value>Estado actual: {0}</value></data>
+  <data name="Wizard_Back" xml:space="preserve"><value>Volver al teléfono</value></data>
+  <data name="Settings_Title" xml:space="preserve"><value>Configuración de duplicación</value></data>
+  <data name="Settings_Resolution" xml:space="preserve"><value>Resolución máxima</value></data>
+  <data name="Settings_Fps" xml:space="preserve"><value>FPS máximos</value></data>
+  <data name="Settings_Bitrate" xml:space="preserve"><value>Bitrate de vídeo (Mbit/s)</value></data>
+  <data name="Settings_Audio" xml:space="preserve"><value>Transmitir el audio del teléfono al PC</value></data>
+  <data name="Settings_ScreenOff" xml:space="preserve"><value>Apagar la pantalla del teléfono</value></data>
+  <data name="Settings_StayAwake" xml:space="preserve"><value>Mantener el teléfono activo</value></data>
+  <data name="Settings_OnTop" xml:space="preserve"><value>Mantener la ventana siempre encima</value></data>
+  <data name="Settings_Fullscreen" xml:space="preserve"><value>Pantalla completa</value></data>
+  <data name="Settings_WindowTitle" xml:space="preserve"><value>Título de la ventana (vacío = automático)</value></data>
+  <data name="Settings_Gamepad" xml:space="preserve"><value>Mando</value></data>
+  <data name="Settings_GamepadHelp" xml:space="preserve"><value>UHID simula un mando HID con el módulo UHID del teléfono; también funciona por Wi-Fi y es la opción recomendada, pero puede fallar en algunos dispositivos o versiones de Android. AOA usa el protocolo de accesorios USB; en Windows puede no funcionar durante la duplicación porque ADB ya tiene abierto el dispositivo USB.</value></data>
+  <data name="Settings_ThemeTitle" xml:space="preserve"><value>Apariencia</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Idioma de la aplicación</value></data>
+  <data name="Settings_LanguageRestart" xml:space="preserve"><value>El idioma seleccionado se aplicará la próxima vez que inicies la aplicación.</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Tema (Claro / Oscuro)</value></data>
+  <data name="Settings_CheckUpdates" xml:space="preserve"><value>Buscar actualizaciones al iniciar (requiere internet)</value></data>
+  <data name="Settings_ControllerTitle" xml:space="preserve"><value>Usar el mando como PS5</value></data>
+  <data name="Settings_ControllerAsPs5" xml:space="preserve"><value>Tratar cualquier mando como uno de PS5</value></data>
+  <data name="Settings_ControllerNote" xml:space="preserve"><value>Se procesa en el PC: los botones (PS4, Switch Pro, Xbox, etc.) se adaptan al diseño de PS5 antes de enviarse al teléfono. El teléfono no verá un DualSense real; scrcpy usa una identidad genérica de mando.</value></data>
+  <data name="Settings_ButtonMapTitle" xml:space="preserve"><value>Asignación de botones</value></data>
+  <data name="Settings_ButtonMapHelp" xml:space="preserve"><value>Para cada botón de PS5, elige qué botón físico del mando lo activa.</value></data>
+  <data name="Settings_DetectControllers" xml:space="preserve"><value>Detectar mandos</value></data>
+  <data name="Settings_ResetMap" xml:space="preserve"><value>Restablecer</value></data>
+  <data name="Gamepad_Disabled" xml:space="preserve"><value>Desactivado</value></data>
+  <data name="Gamepad_Uhid" xml:space="preserve"><value>UHID (recomendado)</value></data>
+  <data name="Gamepad_Aoa" xml:space="preserve"><value>AOA (solo USB)</value></data>
+  <data name="Res_Original" xml:space="preserve"><value>Original</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>Claro</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>Oscuro</value></data>
+  <data name="Log_Title" xml:space="preserve"><value>Registro de eventos</value></data>
+  <data name="Log_Clear" xml:space="preserve"><value>Vaciar</value></data>
+  <data name="Log_Copy" xml:space="preserve"><value>Copiar registro</value></data>
+  <data name="Log_CopyDiagnostics" xml:space="preserve"><value>Copiar diagnóstico</value></data>
+  <data name="Log_RestartAdb" xml:space="preserve"><value>Reiniciar ADB</value></data>
+  <data name="Log_OpenFolder" xml:space="preserve"><value>Abrir carpeta de registros</value></data>
+  <data name="Log_ExportDiagnostics" xml:space="preserve"><value>Exportar diagnóstico</value></data>
+  <data name="Log_ReportFilter" xml:space="preserve"><value>Informe de texto (*.txt)|*.txt|Todos los archivos (*.*)|*.*</value></data>
+  <data name="Log_ReportExported" xml:space="preserve"><value>Informe de diagnóstico exportado.</value></data>
+  <data name="Log_ReportExportFailed" xml:space="preserve"><value>No se pudo exportar el informe de diagnóstico: {0}</value></data>
+  <data name="Log_OpenFolderFailed" xml:space="preserve"><value>No se pudo abrir la carpeta de registros: {0}</value></data>
+  <data name="Log_AdbRestartAttempt" xml:space="preserve"><value>Reiniciando el servicio ADB.</value></data>
+  <data name="Log_AdbRestartFailed" xml:space="preserve"><value>No se pudo reiniciar el servicio ADB.</value></data>
+  <data name="Log_AdbRestartError" xml:space="preserve"><value>Error al reiniciar ADB: {0}</value></data>
+  <data name="Log_AdbRestartSuccess" xml:space="preserve"><value>Servicio ADB reiniciado.</value></data>
+  <data name="Log_DiagnosticsCopied" xml:space="preserve"><value>Diagnóstico copiado al portapapeles.</value></data>
+  <data name="Controller_None" xml:space="preserve"><value>No se detectó ningún mando.</value></data>
+  <data name="Controller_Found" xml:space="preserve"><value>Mandos detectados ({0}): {1}</value></data>
+  <data name="Log_ControllerDetectFailed" xml:space="preserve"><value>No se pudieron detectar los mandos: {0}</value></data>
+  <data name="Ps5_a" xml:space="preserve"><value>Cruz</value></data>
+  <data name="Ps5_b" xml:space="preserve"><value>Círculo</value></data>
+  <data name="Ps5_x" xml:space="preserve"><value>Cuadrado</value></data>
+  <data name="Ps5_y" xml:space="preserve"><value>Triángulo</value></data>
+  <data name="Ps5_back" xml:space="preserve"><value>Create</value></data>
+  <data name="Ps5_guide" xml:space="preserve"><value>PS</value></data>
+  <data name="Ps5_start" xml:space="preserve"><value>Options</value></data>
+  <data name="Ps5_leftstick" xml:space="preserve"><value>L3</value></data>
+  <data name="Ps5_rightstick" xml:space="preserve"><value>R3</value></data>
+  <data name="Ps5_leftshoulder" xml:space="preserve"><value>L1</value></data>
+  <data name="Ps5_rightshoulder" xml:space="preserve"><value>R1</value></data>
+  <data name="Ps5_dpup" xml:space="preserve"><value>Cruceta arriba</value></data>
+  <data name="Ps5_dpdown" xml:space="preserve"><value>Cruceta abajo</value></data>
+  <data name="Ps5_dpleft" xml:space="preserve"><value>Cruceta izquierda</value></data>
+  <data name="Ps5_dpright" xml:space="preserve"><value>Cruceta derecha</value></data>
+  <data name="Profile_LowLatency" xml:space="preserve"><value>Baja latencia (PS Remote Play)</value></data>
+  <data name="Profile_HighQuality" xml:space="preserve"><value>Alta calidad</value></data>
+  <data name="Profiles_Title" xml:space="preserve"><value>Perfiles</value></data>
+  <data name="Profiles_Help" xml:space="preserve"><value>Un perfil es un conjunto de ajustes guardado con un nombre. Aplícalo para cambiarlos todos a la vez.</value></data>
+  <data name="Profiles_Apply" xml:space="preserve"><value>Aplicar</value></data>
+  <data name="Profiles_Delete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="Profiles_SaveHeader" xml:space="preserve"><value>Guardar la configuración actual como perfil</value></data>
+  <data name="Profiles_NamePlaceholder" xml:space="preserve"><value>Nombre del perfil</value></data>
+  <data name="Profiles_SaveAs" xml:space="preserve"><value>Guardar perfil</value></data>
+  <data name="Profiles_Active" xml:space="preserve"><value>Perfil activo: {0}</value></data>
+  <data name="Profiles_Applied" xml:space="preserve"><value>Perfil «{0}» aplicado.</value></data>
+  <data name="Profiles_Saved" xml:space="preserve"><value>Perfil «{0}» guardado.</value></data>
+  <data name="Profiles_Deleted" xml:space="preserve"><value>Perfil «{0}» eliminado.</value></data>
+  <data name="Profiles_NameReserved" xml:space="preserve"><value>«{0}» es el nombre de un perfil integrado. Elige otro nombre.</value></data>
+  <data name="Update_Available" xml:space="preserve"><value>Ya está disponible CableCast {0} (versión instalada: {1}). Se conservarán la configuración y los perfiles.</value></data>
+  <data name="Update_Download" xml:space="preserve"><value>Descargar</value></data>
+  <data name="Update_Dismiss" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>Descargando actualización… {0}%</value></data>
+  <data name="Update_Ready" xml:space="preserve"><value>Actualización descargada. Pulsa «Actualizar» para cerrar CableCast e instalarla conservando la configuración y los perfiles.</value></data>
+  <data name="Update_Upgrade" xml:space="preserve"><value>Actualizar</value></data>
+  <data name="Update_Install" xml:space="preserve"><value>Instalar</value></data>
+  <data name="Update_Failed" xml:space="preserve"><value>La descarga ha fallado. Comprueba la conexión y vuelve a intentarlo.</value></data>
+  <data name="Update_Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Log_UpdateAvailable" xml:space="preserve"><value>Actualización disponible: {0}.</value></data>
+  <data name="Log_UpdateCheckFailed" xml:space="preserve"><value>No se pudo comprobar si hay actualizaciones (puede que no haya conexión): {0}</value></data>
+  <data name="Err_ScrcpyMissing" xml:space="preserve"><value>No se encontró scrcpy en «{0}». Reinstala la aplicación.</value></data>
+  <data name="Err_StartFailed" xml:space="preserve"><value>No se pudo iniciar scrcpy: {0}</value></data>
+  <data name="Err_StopFailed" xml:space="preserve"><value>No se pudo detener scrcpy: {0}</value></data>
+  <data name="Err_ScrcpyExit" xml:space="preserve"><value>scrcpy terminó con un error (código {0}). Abre el registro para ver los detalles.</value></data>
+  <data name="Err_InvalidSettings" xml:space="preserve"><value>Uno o más ajustes de duplicación no son válidos. Restablece los valores predeterminados o cambia la resolución, los FPS y el bitrate.</value></data>
+  <data name="Err_AoaNeedsUsb" xml:space="preserve"><value>El modo de mando AOA requiere un cable USB. Conecta el teléfono por USB o selecciona UHID.</value></data>
+  <data name="Err_Unauthorized" xml:space="preserve"><value>El teléfono no ha autorizado este PC. Desbloquéalo y pulsa «Permitir» en el aviso de depuración USB.</value></data>
+  <data name="Err_Offline" xml:space="preserve"><value>El teléfono aparece sin conexión. Desconecta y vuelve a conectar el cable e inténtalo de nuevo.</value></data>
+  <data name="Err_NoDevice" xml:space="preserve"><value>No se encontró ningún teléfono. Comprueba el cable y que la depuración USB esté activada.</value></data>
+  <data name="Err_Disconnected" xml:space="preserve"><value>El teléfono se desconectó durante la duplicación.</value></data>
+  <data name="Err_AdbDaemon" xml:space="preserve"><value>El servicio ADB no responde. Vuelve a intentarlo en unos segundos; la aplicación lo reinicia automáticamente.</value></data>
+  <data name="Err_ServerConnection" xml:space="preserve"><value>No se pudo conectar con el teléfono. Desconecta y vuelve a conectar el cable e inténtalo de nuevo.</value></data>
+  <data name="Err_Uhid" xml:space="preserve"><value>El modo de mando UHID no está disponible en este teléfono. Prueba AOA por USB (puede no funcionar durante la duplicación en Windows) o desactiva el mando.</value></data>
+  <data name="Err_Aoa" xml:space="preserve"><value>No se pudo usar el modo AOA. En Windows puede fallar durante la duplicación porque ADB ya está usando el dispositivo USB. Prueba UHID o desactiva el mando.</value></data>
+  <data name="Err_Encoder" xml:space="preserve"><value>El teléfono no pudo codificar el vídeo con estos ajustes. Reduce la resolución, los FPS o el bitrate.</value></data>
+  <data name="Err_InjectEvents" xml:space="preserve"><value>El teléfono ha rechazado los comandos del PC. Algunos modelos requieren «Depuración USB (ajustes de seguridad)» en las Opciones de desarrollador.</value></data>
+  <data name="Err_Gamepad" xml:space="preserve"><value>El teléfono no aceptó el envío de eventos del mando. Comprueba el modo seleccionado y prueba el otro modo disponible.</value></data>
+  <data name="Phones_Title" xml:space="preserve"><value>Cómo activar la depuración USB</value></data>
+  <data name="Phones_Intro" xml:space="preserve"><value>La opción está oculta y su nombre cambia según la marca. Elige tu teléfono y sigue los pasos.</value></data>
+  <data name="Phones_Pick" xml:space="preserve"><value>Marca del teléfono</value></data>
+  <data name="Phones_Tip" xml:space="preserve"><value>Consejo: busca «desarrollador» en la barra de búsqueda de Ajustes.</value></data>
+  <data name="Phones_Common" xml:space="preserve"><value>Después de activar la depuración USB</value></data>
+  <data name="Phones_CommonSteps" xml:space="preserve"><value>Conecta el teléfono al PC con un cable que transfiera datos (no solo carga).
+Si el teléfono lo pregunta, elige «Transferir archivos».
+En el teléfono aparecerá «¿Permitir depuración USB?»: marca «Permitir siempre» y confirma.
+En la pantalla principal de CableCast debería aparecer «Listo».</value></data>
+  <data name="Phones_Brand_xiaomi" xml:space="preserve"><value>Xiaomi / Redmi / POCO</value></data>
+  <data name="Phones_Steps_xiaomi" xml:space="preserve"><value>Ve a Ajustes → Información del teléfono.
+Pulsa 7 veces «Versión de MIUI» (en HyperOS: «Versión del SO» o «Versión de HyperOS»).
+Vuelve a Ajustes → Ajustes adicionales → Opciones de desarrollador (no está en el menú principal).
+Activa «Depuración USB».
+Activa también «Depuración USB (ajustes de seguridad)»: sin ella, el teclado, el ratón y el mando podrían no funcionar. Puede requerir iniciar sesión en la cuenta Mi y tener una SIM insertada.
+Activa «Instalar vía USB» si aparece.</value></data>
+  <data name="Phones_Brand_samsung" xml:space="preserve"><value>Samsung</value></data>
+  <data name="Phones_Steps_samsung" xml:space="preserve"><value>Ve a Ajustes → Información del teléfono → Información de software.
+Pulsa 7 veces «Número de compilación».
+Vuelve atrás: «Opciones de desarrollador» aparece al final de Ajustes.
+Activa «Depuración USB».</value></data>
+  <data name="Phones_Brand_pixel" xml:space="preserve"><value>Google Pixel / Motorola / Sony / Nothing</value></data>
+  <data name="Phones_Steps_pixel" xml:space="preserve"><value>Ve a Ajustes → Información del teléfono.
+Pulsa 7 veces «Número de compilación».
+Ve a Ajustes → Sistema → Opciones de desarrollador.
+Activa «Depuración USB».</value></data>
+  <data name="Phones_Brand_oneplus" xml:space="preserve"><value>OnePlus</value></data>
+  <data name="Phones_Steps_oneplus" xml:space="preserve"><value>Ve a Ajustes → Información del dispositivo.
+Pulsa 7 veces «Número de compilación».
+Ve a Ajustes → Sistema → Opciones de desarrollador.
+Activa «Depuración USB».</value></data>
+  <data name="Phones_Brand_oppo" xml:space="preserve"><value>OPPO / Realme</value></data>
+  <data name="Phones_Steps_oppo" xml:space="preserve"><value>Ve a Ajustes → Información del dispositivo → Versión.
+Pulsa 7 veces «Número de compilación».
+Ve a Ajustes → Ajustes adicionales → Opciones de desarrollador.
+Activa «Depuración USB».</value></data>
+  <data name="Phones_Brand_vivo" xml:space="preserve"><value>Vivo / iQOO</value></data>
+  <data name="Phones_Steps_vivo" xml:space="preserve"><value>Ve a Ajustes → Información del teléfono → Información de versión.
+Pulsa 7 veces «Número de compilación».
+Ve a Ajustes → Sistema (u Otros ajustes) → Opciones de desarrollador.
+Activa «Depuración USB».</value></data>
+  <data name="Phones_Brand_huawei" xml:space="preserve"><value>Huawei / Honor</value></data>
+  <data name="Phones_Steps_huawei" xml:space="preserve"><value>Ve a Ajustes → Información del teléfono.
+Pulsa 7 veces «Número de compilación».
+Ve a Ajustes → Sistema y actualizaciones → Opciones de desarrollador.
+Activa «Depuración USB». Si aparece la selección del modo USB, elige «Transferir archivos».</value></data>
+  <data name="Phones_Brand_other" xml:space="preserve"><value>Otra marca</value></data>
+  <data name="Phones_Steps_other" xml:space="preserve"><value>Busca «Información del teléfono» en Ajustes.
+Pulsa 7 veces «Número de compilación» (o «Versión de software», «Versión de MIUI»).
+Busca «Opciones de desarrollador» (a menudo en Sistema o Ajustes adicionales).
+Activa «Depuración USB».</value></data>
+  <data name="Xiaomi_Unauthorized" xml:space="preserve"><value>Dispositivo Xiaomi/Redmi/POCO no autorizado. Desbloquea el teléfono y pulsa «Permitir» en el aviso de depuración USB. Si no aparece, desconecta y vuelve a conectar el cable; si es necesario, revoca las autorizaciones de depuración USB y vuelve a intentarlo. Algunos modelos también requieren «Depuración USB (ajustes de seguridad)» para enviar comandos de teclado y ratón; puede ser necesario reiniciar después de activarla.</value></data>
+  <data name="Xiaomi_UsbDebuggingOff" xml:space="preserve"><value>Windows ha detectado un dispositivo Xiaomi/Redmi/POCO. Comprueba que «Depuración USB» esté activada y que el cable admita datos. Algunos modelos también pueden requerir «Depuración USB (ajustes de seguridad)» para enviar comandos.</value></data>
+  <data name="Xiaomi_Offline" xml:space="preserve"><value>Dispositivo Xiaomi detectado, pero sin conexión. Desbloquea la pantalla, usa un puerto USB directo y cierra temporalmente otras herramientas que utilicen ADB de forma exclusiva.</value></data>
+  <data name="Xiaomi_NoDevice" xml:space="preserve"><value>Windows detecta un dispositivo Xiaomi, pero ADB no. Comprueba la transferencia de archivos, la depuración USB y los permisos de seguridad de MIUI/HyperOS.</value></data>
+  <data name="Xiaomi_Default" xml:space="preserve"><value>Dispositivo Xiaomi/Redmi/POCO detectado. Mantén el teléfono desbloqueado durante la primera autorización; las opciones y restricciones varían según el modelo y la versión de MIUI/HyperOS.</value></data>
+  <data name="Xiaomi_InjectEvents" xml:space="preserve"><value>El teléfono ha rechazado los eventos de entrada (INJECT_EVENTS). Algunos dispositivos Xiaomi requieren «Depuración USB (ajustes de seguridad)» en las Opciones de desarrollador; el proyecto scrcpy indica que puede ser necesario reiniciar.</value></data>
+  <data name="Xiaomi_Uhid" xml:space="preserve"><value>El mando UHID no se ha inicializado. scrcpy indica que UHID puede no funcionar en algunas versiones de Android o dispositivos; prueba AOA por USB o desactiva el mando.</value></data>
+  <data name="Xiaomi_HyperOs" xml:space="preserve"><value>HyperOS {0} detectado. CableCast no puede determinar automáticamente qué permisos están disponibles en este modelo; revisa las Opciones de desarrollador y los mensajes del teléfono.</value></data>
+  <data name="Diag_Adb" xml:space="preserve"><value>ADB: {0}</value></data>
+  <data name="Diag_Device" xml:space="preserve"><value>Dispositivo: {0}</value></data>
+  <data name="Diag_UsbAuthorization" xml:space="preserve"><value>Autorización USB: {0}</value></data>
+  <data name="Diag_Scrcpy" xml:space="preserve"><value>scrcpy: {0}</value></data>
+  <data name="Diag_Controller" xml:space="preserve"><value>Mando: {0}</value></data>
+  <data name="Diag_ControllerMode" xml:space="preserve"><value>Modo UHID/AOA: {0}</value></data>
+  <data name="Diag_Profile" xml:space="preserve"><value>Perfil activo: {0}</value></data>
+  <data name="Diag_NotAvailable" xml:space="preserve"><value>no disponible</value></data>
+  <data name="Diag_Available" xml:space="preserve"><value>disponible</value></data>
+  <data name="Diag_Connected" xml:space="preserve"><value>conectado</value></data>
+  <data name="Diag_Unauthorized" xml:space="preserve"><value>no autorizado</value></data>
+  <data name="Diag_Offline" xml:space="preserve"><value>sin conexión</value></data>
+  <data name="Diag_NotConnected" xml:space="preserve"><value>no conectado</value></data>
+  <data name="Diag_Unknown" xml:space="preserve"><value>desconocido</value></data>
+  <data name="Diag_Authorized" xml:space="preserve"><value>autorizado</value></data>
+  <data name="Diag_Pending" xml:space="preserve"><value>pendiente de autorización en el teléfono</value></data>
+  <data name="Diag_DebuggingOff" xml:space="preserve"><value>depuración USB desactivada</value></data>
+  <data name="Diag_NotApplicable" xml:space="preserve"><value>no aplicable</value></data>
+  <data name="Diag_Running" xml:space="preserve"><value>en ejecución</value></data>
+  <data name="Diag_Starting" xml:space="preserve"><value>iniciando</value></data>
+  <data name="Diag_Stopping" xml:space="preserve"><value>deteniendo</value></data>
+  <data name="Diag_Stopped" xml:space="preserve"><value>detenido</value></data>
+  <data name="Diag_Disabled" xml:space="preserve"><value>desactivado</value></data>
+  <data name="Diag_Detected" xml:space="preserve"><value>detectado</value></data>
+  <data name="Diag_NotDetected" xml:space="preserve"><value>no detectado</value></data>
+  <data name="Diag_Configured" xml:space="preserve"><value>activo (hardware no comprobado)</value></data>
+  <data name="Diag_PhoneState" xml:space="preserve"><value>Estado del teléfono: {0}</value></data>
+  <data name="Diag_Manufacturer" xml:space="preserve"><value>Fabricante: {0}</value></data>
+  <data name="Diag_Android" xml:space="preserve"><value>Android: {0}</value></data>
+  <data name="Diag_Miui" xml:space="preserve"><value>MIUI: {0}</value></data>
+  <data name="Diag_HyperOs" xml:space="preserve"><value>HyperOS: {0}</value></data>
+  <data name="Diag_Compatibility" xml:space="preserve"><value>Compatibilidad: {0}</value></data>
+  <data name="Diag_Detail" xml:space="preserve"><value>Detalles: {0}</value></data>
+  <data name="Diag_Resolution" xml:space="preserve"><value>Resolución máxima: {0}</value></data>
+  <data name="Diag_Performance" xml:space="preserve"><value>FPS máximos: {0}  Bitrate: {1} Mbit/s</value></data>
+  <data name="Diag_Audio" xml:space="preserve"><value>Audio: {0}  Pantalla apagada: {1}  Mantener activa: {2}</value></data>
+  <data name="Diag_Window" xml:space="preserve"><value>Siempre encima: {0}  Pantalla completa: {1}</value></data>
+  <data name="Diag_Gamepad" xml:space="preserve"><value>Mando: {0}</value></data>
+  <data name="Diag_RecentLog" xml:space="preserve"><value>--- Registro reciente ---</value></data>
+  <data name="Diag_AppVersion" xml:space="preserve"><value>{0}, versión {1}</value></data>
+  <data name="Diag_ScrcpyVersion" xml:space="preserve"><value>scrcpy {0}</value></data>
+  <data name="Diag_OS" xml:space="preserve"><value>Sistema operativo: {0}</value></data>
+  <data name="Diag_DotNet" xml:space="preserve"><value>.NET: {0}</value></data>
+  <data name="Diag_Date" xml:space="preserve"><value>Fecha: {0:yyyy-MM-dd HH:mm:ss}</value></data>
+  <data name="Diag_DeviceDetails" xml:space="preserve"><value>Dispositivo: {0} (USB: {1})</value></data>
+  <data name="Diag_Yes" xml:space="preserve"><value>sí</value></data>
+  <data name="Diag_No" xml:space="preserve"><value>no</value></data>
+  <data name="Diag_Original" xml:space="preserve"><value>original</value></data>
+  <data name="App_ErrorRecoverable" xml:space="preserve"><value>Se ha producido un problema no crítico. La aplicación seguirá funcionando, pero puede que tengas que repetir la última operación.</value></data>
+  <data name="App_ErrorRecoverableTitle" xml:space="preserve"><value>CableCast - Error recuperable</value></data>
+  <data name="App_ErrorCritical" xml:space="preserve"><value>Se ha producido un error crítico. CableCast se cerrará para evitar que la aplicación quede en un estado incoherente.</value></data>
+  <data name="App_ErrorCriticalTitle" xml:space="preserve"><value>CableCast - Error crítico</value></data>
+  <data name="App_StartupFailed" xml:space="preserve"><value>CableCast no se puede iniciar porque el estado de la aplicación no está disponible.</value></data>
+  <data name="App_StartupFailedTitle" xml:space="preserve"><value>CableCast - Inicio interrumpido</value></data>
+  <data name="Log_Starting" xml:space="preserve"><value>Iniciando la duplicación de {0}…</value></data>
+  <data name="Log_Stopped" xml:space="preserve"><value>Duplicación detenida.</value></data>
+  <data name="Log_ClosedByUser" xml:space="preserve"><value>Se ha cerrado la ventana de duplicación.</value></data>
+  <data name="Log_PhoneLost" xml:space="preserve"><value>El teléfono ya no está listo; deteniendo la duplicación.</value></data>
+  <data name="Log_AdbConnectionAttempt" xml:space="preserve"><value>Se ha iniciado la búsqueda de dispositivos Android con ADB.</value></data>
+  <data name="Log_AdbError" xml:space="preserve"><value>Error de ADB: {0}</value></data>
+  <data name="Log_DeviceConnected" xml:space="preserve"><value>Dispositivo Android listo: {0}.</value></data>
+  <data name="Log_DeviceDisconnected" xml:space="preserve"><value>El dispositivo Android ya no está listo.</value></data>
+  <data name="Log_DeviceSelected" xml:space="preserve"><value>Dispositivo seleccionado: {0}.</value></data>
+  <data name="Log_DeviceChangedStopMirror" xml:space="preserve"><value>Ha cambiado el dispositivo seleccionado; se detiene la duplicación antes de usar otro teléfono.</value></data>
+  <data name="Log_ControllerMode" xml:space="preserve"><value>Modo de mando seleccionado: {0}.</value></data>
+  <data name="Log_SettingsCorrupt" xml:space="preserve"><value>No se pudo leer el archivo de configuración; se usarán los valores predeterminados ({0}).</value></data>
+  <data name="Log_SettingsSaveFailed" xml:space="preserve"><value>No se pudo guardar la configuración: {0}</value></data>
+  <data name="Log_UpdateDownloadFailed" xml:space="preserve"><value>No se pudo descargar la actualización: {0}</value></data>
+</root>

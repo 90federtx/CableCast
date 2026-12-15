@@ -34,6 +34,12 @@
             <ui:Card Padding="24" Margin="0,16,0,0">
                 <StackPanel>
                     <ui:TextBlock Text="{loc:L Settings_ThemeTitle}" FontTypography="Subtitle" Margin="0,0,0,8" />
+                    <TextBlock Text="{loc:L Settings_Language}" />
+                    <ComboBox ItemsSource="{Binding Languages}" DisplayMemberPath="Label" SelectedValuePath="Code"
+                              SelectedValue="{Binding Language, Mode=TwoWay}" Margin="0,4,0,4"
+                              MinWidth="200" HorizontalAlignment="Left" />
+                    <ui:TextBlock Text="{Binding LanguageRestartNote}" TextWrapping="Wrap" Margin="0,0,0,12"
+                                  Foreground="{DynamicResource TextFillColorSecondaryBrush}" />
                     <TextBlock Text="{loc:L Settings_Theme}" />
                     <ComboBox ItemsSource="{Binding Themes}" DisplayMemberPath="Label" SelectedValuePath="Value"
                               SelectedValue="{Binding Theme, Mode=TwoWay}" Margin="0,4,0,12" MinWidth="200" HorizontalAlignment="Left" />

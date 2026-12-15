@@ -10,11 +10,14 @@
             <RowDefinition Height="*" />
         </Grid.RowDefinitions>
         <ui:TextBlock Text="{loc:L Log_Title}" FontTypography="Title" Margin="0,0,0,12" />
-        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,12">
+        <WrapPanel Grid.Row="1" Margin="0,0,0,12">
             <ui:Button Content="{loc:L Log_Copy}" Command="{Binding CopyCommand}" />
             <ui:Button Content="{loc:L Log_CopyDiagnostics}" Command="{Binding CopyDiagnosticsCommand}" Appearance="Primary" Margin="8,0,0,0" />
             <ui:Button Content="{loc:L Log_Clear}" Command="{Binding ClearCommand}" Margin="8,0,0,0" />
-        </StackPanel>
+            <ui:Button Content="{loc:L Log_RestartAdb}" Command="{Binding RestartAdbCommand}" Margin="8,0,0,0" />
+            <ui:Button Content="{loc:L Log_OpenFolder}" Command="{Binding OpenLogFolderCommand}" Margin="8,0,0,0" />
+            <ui:Button Content="{loc:L Log_ExportDiagnostics}" Command="{Binding ExportDiagnosticsCommand}" Margin="8,0,0,0" />
+        </WrapPanel>
         <ListBox x:Name="List" Background="Transparent" loc:WheelScroll.Enabled="True" Grid.Row="2" ItemsSource="{Binding Entries}"
                  ScrollViewer.HorizontalScrollBarVisibility="Disabled">
             <ListBox.ItemTemplate>

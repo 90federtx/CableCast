@@ -210,6 +210,31 @@ public sealed class DeviceMonitor : IDisposable
         finally { _gate.Release(); }
     }
 
+    public async Task<bool> RestartAdbAsync(CancellationToken ct = default)
+    {
+        await _gate.WaitAsync(ct).ConfigureAwait(false);
+        try
+        {
+            _log?.Info(Loc.Get("Log_AdbRestartAttempt"));
+            if (!await _adb.RestartServerAsync(ct).ConfigureAwait(false))
+            {
+                _log?.Warn(Loc.Get("Log_AdbRestartFailed"));
+                return false;
+            }
+        }
+        catch (OperationCanceledException) { throw; }
+        catch (Exception ex)
+        {
+            _log?.Warn(Loc.Format("Log_AdbRestartError", ex.Message));
+            return false;
+        }
+        finally { _gate.Release(); }
+
+        await RefreshAsync(ct).ConfigureAwait(false);
+        _log?.Info(Loc.Get("Log_AdbRestartSuccess"));
+        return true;
+    }
+
     private async Task<AdbQueryResult> SafeListAsync(CancellationToken ct)
     {
         try { return await _adb.ListDevicesAsync(ct).ConfigureAwait(false); }
